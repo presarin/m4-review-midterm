@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>เตรียมสอบกลางภาค ค 31102</title>
+<meta name="description" content="หน้าเว็บภาษาไทยสำหรับทบทวนคณิตศาสตร์ ม.4 เรื่องความสัมพันธ์และฟังก์ชัน ออกแบบสำหรับมือถือ มีเมนูล่าง 5 ปุ่ม สรุป 10 หัวข้อแบบแตะเปิด แบบฝึกหัดทีละข้อที่ตรวจทันที โจทย์แสดงวิธีทำ ชุดจับเวลา 12 ข้อ และลิงก์คลังเกม พื้นขาวตัดน้ำเงิน Thai math exam review, practice quiz, study guide.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1230);--ink:light-dark(#14173a,#eef0ff);--mut:light-dark(#535877,#b3b8dc);
+--blue:light-dark(#2336c4,#2b3fd6);--link:light-dark(#2336c4,#aab6ff);--soft:light-dark(#eceffd,#1b2050);--line:light-dark(#cdd3f2,#383f7d);
+--red:light-dark(#d1301b,#ff8a75);--redbg:light-dark(#ffebe6,#43202c);--ok:light-dark(#0b6b56,#7fe0c4);--okbg:light-dark(#dff5ee,#123c40);--hot:#ff6a4d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Anuphan,"Noto Sans Thai","Sarabun",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(34px,5.4vw,52px);line-height:1.2;font-weight:700;text-wrap:balance}
+h1 span{display:inline-block}h2{font-size:clamp(28px,4vw,40px);line-height:1.25;font-weight:700}h3{font-size:22px;line-height:1.35;font-weight:700}
+.lead{max-width:62ch;margin-top:8px;color:var(--mut)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:6px 16px;font-weight:600}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.go{background:var(--blue);border-color:var(--blue);color:#fff}
+a{color:var(--link);font-weight:600}
+.hero p{color:#e2e6ff;margin-top:12px;max-width:46ch}
+.when{font-size:19px;font-weight:600;color:#fff!important}
+.go2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.go2 a{background:#fff;color:#2336c4;border-radius:10px;padding:9px 18px;text-decoration:none}.go2 a+a{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #b8c1ff}
+.lab svg{display:block;width:100%;height:auto;max-height:430px}
+.eq{font-size:clamp(20px,2.6vw,26px);text-align:center;min-height:44px}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.ctl>div{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;background:#1a2aa3;border-radius:12px}
+.ctl button,.pick button{background:none;border:0;color:#fff;padding:0 10px}.ctl button{font-size:24px}.ctl span{font-size:15px;line-height:1.2;font-variant-numeric:tabular-nums}
+.pick{display:flex;justify-content:center;gap:4px}.pick button[aria-pressed=true]{background:#fff;color:#2336c4}
+.say{text-align:center;margin:10px auto 0!important;max-width:none!important}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1.5px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:4px max(5vw,16px)}
+nav a{flex:none;text-decoration:none;padding:9px 12px;color:var(--ink)}
+.plan{list-style:none;padding:0;margin-top:24px;display:grid;grid-template-columns:3fr 5fr 3fr 2.5fr;gap:4px}
+.plan li{background:var(--soft);padding:14px 16px;border-radius:4px}.plan li:first-child{border-radius:14px 4px 4px 14px}.plan li:last-child{border-radius:4px 14px 14px 4px;background:var(--hot);color:#2a0a02}
+.plan b{display:block;font-size:22px;line-height:1.3}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.jump button{font-weight:500;padding:6px 14px}.jump button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.jump small{font-size:14px;opacity:.85;font-variant-numeric:tabular-nums}
+.sum{background:var(--soft)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px clamp(20px,4vw,56px);padding:28px 0;border-top:1.5px solid var(--line)}
+.top:first-of-type{margin-top:24px}
+.top h3{grid-column:1/-1;font-size:25px}
+.fm{background:var(--blue);color:#fff;border-radius:12px;padding:12px 16px;margin:6px 0 12px;overflow-x:auto}.fm div{padding:4px 0;white-space:nowrap}
+.top ul{padding-left:1.2em}.top li{margin:5px 0}
+.ex{background:var(--bg);border-radius:12px;padding:14px 18px}.ex ol{padding-left:1.3em;margin-top:6px}.ex li{margin:6px 0}
+.trap{color:var(--red);margin-top:12px;font-weight:500}.more{margin-top:12px}
+.q{padding:24px 0;border-top:1.5px solid var(--line);max-width:820px;margin:auto}.qs{margin-top:20px}
+.q>p{font-size:18px}.q .no{font-weight:700;margin-right:6px}
+.q svg.g{display:block;width:min(100%,320px);margin:12px 0}
+.ch{display:grid;gap:8px;margin-top:14px}
+.ch button{display:grid;grid-template-columns:30px minmax(0,1fr);text-align:left;align-items:center;font-weight:400;padding:8px 14px;overflow-x:auto}
+.ch b{font-weight:600}.ch button:hover:enabled{border-color:var(--link)}
+.ch .r{background:var(--okbg);border-color:var(--ok)}.ch .x{background:var(--redbg);border-color:var(--red)}.ch .sel{border-color:var(--link);box-shadow:inset 0 0 0 1.5px var(--link)}
+.fill{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.fill input{width:150px;height:46px;border:1.5px solid var(--mut);border-radius:10px;background:var(--bg);padding:0 12px;font-size:18px}
+.fb{margin-top:12px;border-radius:12px;padding:12px 16px}.fb.y{background:var(--okbg)}.fb.n{background:var(--redbg)}.fb p+p{margin-top:4px}
+.fb button{margin-top:10px}
+.w{display:grid;grid-template-columns:minmax(0,1fr);max-width:820px;margin:auto;padding:26px 0;border-top:1.5px solid var(--line);gap:10px}
+.w ol{padding-left:1.3em}.w li{margin:14px 0}.w li button{margin-top:6px}.w svg.g{width:min(100%,340px);display:block;margin-top:10px}
+.bar{position:sticky;top:53px;z-index:4;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:10px 0;font-weight:600;font-variant-numeric:tabular-nums}
+.big{font-size:clamp(44px,8vw,72px);font-weight:700;line-height:1.1}
+.res{background:var(--soft);border-radius:14px;padding:20px;margin-top:20px}
+.last{background:var(--blue);color:#fff}.last ul{padding-left:1.2em;margin-top:16px;columns:2;column-gap:48px}.last li{break-inside:avoid;margin:0 0 10px}
+.katex{font-size:1.08em}.katex-display{margin:0}
+@media(max-width:760px){.hero .in,.top{grid-template-columns:minmax(0,1fr)}.plan{grid-template-columns:minmax(0,1fr)}.plan li,.plan li:first-child,.plan li:last-child{border-radius:10px}.last ul{columns:1}.ctl>div{grid-template-columns:1fr 1fr}.ctl span{grid-column:1/-1;order:-1;padding-top:8px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+body{font-size:18px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+html{scroll-behavior:auto;scroll-padding-top:12px}
+main{max-width:720px;margin:auto;padding:20px 16px 40px}
+header.t{background:var(--blue);color:#fff;padding:18px 16px}header.t div{max-width:688px;margin:auto}header.t b{font-size:22px;line-height:1.3;display:block}header.t p{color:#e2e6ff;font-size:16px}
+h1{font-size:30px}h2{font-size:28px}
+[hidden]{display:none!important}
+nav.b{position:fixed;inset:auto 0 0;top:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:0 4px env(safe-area-inset-bottom,0px);border:0;border-top:1.5px solid var(--line);overflow:visible;max-width:none}
+nav.b a{display:grid;justify-items:center;gap:2px;padding:9px 0 8px;font-size:14px;line-height:1.2;color:var(--mut);border-radius:0}
+nav.b svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.b a[aria-current]{color:var(--link);font-weight:700;box-shadow:inset 0 3px 0 var(--link)}
+.menu{display:grid;gap:12px;margin-top:18px}
+.menu a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--soft);color:var(--ink);text-decoration:none;border-radius:16px;padding:16px 18px;font-weight:400;font-size:16px;line-height:1.45}
+.menu b{display:block;font-size:21px}.menu a::after{content:"";width:11px;height:11px;border:solid currentColor;border-width:3px 3px 0 0;rotate:45deg;flex:none;margin-right:4px}
+.menu a:first-child{background:var(--blue);color:#fff}
+.tips{margin-top:28px;border-top:1.5px solid var(--line);padding-top:20px}.tips ul{padding-left:1.2em;margin-top:8px}.tips li{margin:7px 0}
+details{border-bottom:1.5px solid var(--line)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:20px;font-weight:600;line-height:1.35;padding:16px 0;min-height:60px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;line-height:1;color:var(--link);flex:none}details[open] summary::after{content:"–"}
+details>div{padding-bottom:22px}details ul{padding-left:1.2em;margin:0}details li{margin:6px 0}
+.ex{background:var(--soft);margin-top:14px}.more{width:100%;min-height:52px}
+.pickt{margin-top:14px;display:block}.pickt select{font:inherit;font-weight:600;width:100%;height:54px;border-radius:12px;border:1.5px solid var(--mut);background:var(--bg);color:var(--ink);padding:0 12px;margin-top:4px}
+.dots{display:flex;gap:8px;margin-top:14px}.dots button{flex:1;padding:0;min-height:44px}.dots button[aria-current]{border-color:var(--link);box-shadow:inset 0 0 0 1.5px var(--link)}.dots .r{background:var(--okbg);border-color:var(--ok)}.dots .x{background:var(--redbg);border-color:var(--red)}
+.dots.many{flex-wrap:wrap}.dots.many button{flex:0 0 48px}
+#qs .q{border:0;padding:18px 0 8px}.q{max-width:none}.q>p{font-size:20px;line-height:1.6}.ch button{min-height:56px;font-size:18px}
+.fill input{height:54px;font-size:20px}.fill .go{min-height:54px;padding-inline:26px}
+.step{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin-top:16px}.step button{min-height:54px}.step:has(button:only-child){grid-template-columns:1fr}
+.w{max-width:none}.bar{top:0;font-size:17px}.play{text-align:center}.play img{border-radius:12px;margin:20px auto 0;display:block;background:#fff}.play .go{display:inline-block;color:#fff;text-decoration:none;border-radius:12px;padding:14px 30px;font-size:20px;margin-top:18px}
+.lab{background:var(--blue);color:#fff;border-radius:14px;padding:14px;margin-top:14px}.lab .say{margin-top:8px}
+.link{background:none;border:0;color:var(--link);text-decoration:underline;font-weight:500;margin-top:20px;padding:0}
+@media(min-width:760px){nav.b{padding-inline:calc(50vw - 340px)}}
+@media(max-width:760px){.ctl>div{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header class="t"><div><b>เตรียมสอบกลางภาค ม.4</b><p id="when">ค 31102 สอบศุกร์ 25 ธ.ค. 2569 เวลา 08:30&nbsp;น.</p></div></header>
+<main>
+<section id="v-home"><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
+<a href="#practice"><span><b>ฝึกทำโจทย์</b>40 ข้อ ทีละข้อ รู้ผลทันที</span></a>
+<a href="#summary"><span><b>อ่านสรุป</b>10 หัวข้อ แตะเพื่อเปิดอ่าน</span></a>
+<a href="#written"><span><b>เขียนแสดงวิธีทำ</b>4 ข้อ มีเฉลยทีละขั้น</span></a>
+<a href="#timed"><span><b>ลองจับเวลา</b>12 ข้อ 25 นาที</span></a>
+<a href="#game"><span><b>เล่นเกม</b>คลังเกม 15 เกม</span></a></div>
+<div class="tips"><h2>จำไว้ก่อนเข้าห้องสอบ</h2><ul><li>แทนค่าลบ ใส่วงเล็บทุกครั้ง</li><li>คูณหรือหารอสมการด้วยจำนวนลบ กลับเครื่องหมาย</li><li>หาโดเมนก่อนตัดทอนเศษส่วน</li><li>เลื่อนกราฟ ข้างในวงเล็บทิศกลับ ข้างนอกทิศตรง</li><li>ฟังก์ชันประกอบ ทำตัวที่ติดกับ x ก่อน</li><li>ค่าสูงสุดหรือต่ำสุดคือ k ไม่ใช่ h</li></ul></div></section>
+<section id="v-summary" hidden><h2>สรุป 10 หัวข้อ</h2><p class="lead">แตะหัวข้อที่อยากอ่าน</p><div id="sum"></div></section>
+<section id="v-practice" hidden><h2>ฝึกทำโจทย์</h2><label class="pickt" for="topic">เลือกหัวข้อ<select id="topic"></select></label><div id="dots"></div><div id="qs"></div></section>
+<section id="v-written" hidden><h2>เขียนแสดงวิธีทำ</h2><p class="lead">ทำในกระดาษก่อน แล้วค่อยเปิดเฉลยทีละข้อย่อย</p><div id="wr" class="qs"></div></section>
+<section id="v-timed" hidden><h2>ลองจับเวลา</h2><p class="lead">12 ข้อ 25 นาที เฉลยหลังส่งคำตอบ</p><div id="tm"></div></section>
+<section id="v-game" class="play" hidden><h2>คลังเกม 15 เกม</h2><p class="lead" style="margin-inline:auto">ใส่รหัสนักเรียน 7 หลักแล้วเล่นได้เลย</p><a class="go" href="https://go.sut.ac.th/x63w21">เปิดเกม</a><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAQAAQAAAABXZhYuAAAIZUlEQVR4nO3dTXLqOBSG4U8m1TDoqjDsGSyhdwBL6Z3g7Izs4C4BduBU9SDpClc9sBQfhGwMhBiS91Td4sey/FxMBgdJR/LvGjAWXr4aEvDoC/0aEvCv5Ie8vuT1e1jAqhgYsC4G/SOQNsXrsICqqIYFvBbDXl962Az6h+jeC40GvL7WKtYPQwLmvwtNhgRM5TTbDAh4mwz+V1BoPuTlH3QDnwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3Ahg61pjIunNOTc3TUtJT845SepofqRXC+gRVXjcSFp3Nz1hJOxmbgEAAAAAAAAAAAAAAAAAAAAgSTN/EHHG6dh7X0l6cc4tM92E5rmseHHYq21mAfPj3ir/tguPPacG2mY3dQsAAAAAAAAAAAAAAAAAAAAASXpuxrdtDhuHw2MGvw7vuzCCLsmbUx6995vjveYA6+Zpuhy26v6vdK2e7ej15m4BAAAAAAAAAAAAAAAAAAAAcHlPJ5Z4OgHwEjL8peqE33tvKwm5MNq/c85NrwK4TgAAAAAAAAAAAAAAAAAAAAD3Aoiz62MsvPcupOje+13I3Mfh9daslf8cwPUCAAAAAAAAAAAAAAAAAAAASAHLr75gXJy+UXaZ+rvq1PxV9ZT5XGSuEpse6dX799u7BQAAAAAAAAAAAAAAAAAAAMAA0aTnLWHT8004Ya26Hl1ZP76rntz+qmagfXa81wvT8zL8U/05Fupdm87G4LcAAAAAAAAAAAAAAAAAAAAAyI5uH0Ys9j4Lr9emA+/9b0mjlqadweg5AAAAAAAAAAAAAAAAAAAA0BuQbtk2N89L6T+dXOi9ieb3gbWkVTMmn6sFb5P+8vDwyOe3l1v5j0n4sYQds+sBAAAAAAAAAAAAAAAAAMC9Aqrzr1T2B6y89865Qs2YvPfNzu/OOVc2TdMsfmxO2ez3mkv4z7wF6/BYNru+nxn39h0AAAAAAAAAAAAAAAAAAAA/BPBUb+fuvPdvzZbtzs6sfzYpuomdaT4P7y3qZN8550a+rjIfl9O3Ab40AAAAAAAAAAAAAAAAAAAAgAsBZfuhKv92OoBtATGRDmm4XdFeaX/j9RhPTfPYbGSaz03TVZ2ap9XjPvcWTNRen67Mv90TMOnXjOJ4AAAAAAAAAAAAAAAAAADgeoDcgvKW+Ct5vTlsYnNYC9iaMXm3H1M1tetnZuH7qhmbjzu/xws+hpH+bfgJIQzf+2R9vAVkrLmYq9mDr2xtpan2qwS0xL18BwAAAAAAAAAAAAAAAAAAwJcDcrupt0Rb06pvB4uPZeqLw4JzzozLS/u16xdNwbm4vVwaMZMPtelcmBTQrI8/Wpuu6/DSOPs1i2Gtnzt8f0bc6pcQAAAAAAAAAAAAAAAAAH4wYJlvdsLo+cmx8C3Rlm9XOsjknWk+SmrSZfp/Vz24fiQ9bztUdf+HHlSPnB+JC1bfb04/pSNu7ksIAAAAAAAAAAAAAAAAAABuCZAr9C41VdtNeO2PSJ8J2IY58pIU1smPksw+LYq3CgXpnXNt49stdfRygE147GieRkntegAAAAAAAAAAAAAAAAD4sYDlVwHSFH2avC4/DbB1zq0OZ9d7s/hdioPuTbOkON6rpDdT5t4f9ijtbxDf8xb0nMCQq0237D7lXr+EAAAAAAAAAAAAAAAAAADgywHXX3k9Cyvak0gXv0t1UfpS9Yp27z9q00XjyHu/DXXrt0mp+6TanQUc8dn4pewcgjh/oKN8vK0UwN52AAAAAAAAAAAAAAAAAADgAsB8aMC0+/BEJ/2cYIfvl+b9kPu/hcT/LRnCfzIT8U3Efe3GYSL+Iv+rQw4wWAAAAAAAAAAAAAAAAAAAAADXBcz7NNovXlc2B9Jp8+kJpT6y+FjxzkZmhr3tMZ70zW8BAAAAAAAAAAAAAAAAAAC4R8Dy03qu+jZcfEyfN4m6XXU/PkiqmzDNbBm73MVXda/71e6a9Dw55cKCc7ko64e0oMDNfQcAAAAAAAAAAAAAAAAAAMDPA3RsLWcjLQ23Mun5qj48SrL6xySLTxL/x8tGz9fmeSn9EZ5awHS/SRosfgcAAAAAAAAAAAAAAAAAAN8M0Gesu6wfYgId18fbxe8tYZfSz0KW/5TsF+frdfJxpL8yvS7D87BePm5YF5t8k1sAAAAAAAAAAAAAAAAAAAB+KKA8+0xb3N0CMgP5dkX7o68Lzi1DU3PIh7w7jZlvatOFoXuXTAa451sAAAAAAAAAAAAAAAAAAAAAZMJmyFW/C6ZJ9fPy46kzU9XHXnpx0szrIJzkMm+/uNZmuwdp/JoHrbPsK8Y3+w4AAAAAAAAAAAAAAAAAAIBvDLA7u23DxPZn51wYEre7v9umUj3QXkpaeb/LDLKf8QlsVGfx6/ql/RkgrV9vo6wfqE0HAAAAAAAAAAAAAAAAAABuDpCbkp6JsZe2c2nrpIUZKneSwsu3ZLv3x+qgl9wg+wmfwLT7cPpfOdL8DMB1AgAAAAAAAAAAAAAAAAAAAEgBy/ZDafyTfztmyVX32WltuhiL/ML3N+fczHu/Me/FOnXOOdtLLDz34pyb62OUPzbzoYRd9N3cLQAAAAAAAAAAAAAAAAAAAD8bsOluOu3Xy4lhx7y37SXox5mBd2lv+F6Sdq5Z1R57XHjpqb3nm7oFAAAAAAAAAAAAAAAAAAAAwBlRNku/bU+TTFMTNiV3WqwvM1wUu4d7vwUAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8BmAzZCXf7+BT6Cshrz8qyv0erzZ9aJSsewq73r12BSFdkMClnqYq32u3xfEDQxYTIe9/qQ4Mr507ZgWPWtCXSvmxcBfgqVapst+Vfji6zeRsjGSPtbfDhKPvtCfQwL+1v/5ytncNRVZwwAAAABJRU5ErkJggg==" width="240" height="240" alt="คิวอาร์โค้ดเปิดคลังเกม"><p>go.sut.ac.th/x63w21</p></section>
+</main>
+<nav class="b" aria-label="เมนู"><a href="#home" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>หน้าแรก</a><a href="#summary" data-v="summary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7a1 1 0 011 1v15a2 2 0 00-2-2H4zM20 4h-7a1 1 0 00-1 1v15a2 2 0 012-2h6z"/></svg>สรุป</a><a href="#practice" data-v="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg>ฝึก</a><a href="#timed" data-v="timed"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>จับเวลา</a><a href="#game" data-v="game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a5 5 0 010 10c-2 0-2-2-5-2s-3 2-5 2A5 5 0 017 8zM8 11v4M6 13h4M16 12v.1M18 14v.1"/></svg>เกม</a></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js"></script>
+<script>
+const R = String.raw;
+/* หัวข้อ: n ชื่อ, f สูตร, k ข้อควรจำ, ex ตัวอย่าง [โจทย์, ขั้นตอน...], trap จุดพลาด */
+const TOPICS = [
+{id:'rel', n:'ความสัมพันธ์', f:[R`n(A\times B)=n(A)\cdot n(B)`, R`\text{จำนวนความสัมพันธ์จาก }A\text{ ไป }B=2^{\,n(A)\cdot n(B)}`],
+ k:[R`$(a,b)=(c,d)$ ก็ต่อเมื่อ $a=c$ และ $b=d$`, R`$r$ เป็นความสัมพันธ์จาก $A$ ไป $B$ เมื่อ $r\subseteq A\times B$ คู่อันดับทุกคู่ต้องมีตัวหน้าอยู่ใน $A$ และตัวหลังอยู่ใน $B$`],
+ ex:[R`$A=\{5,6,7,8\}$, $B=\{45,54,60\}$ และ $r$ คือเซตของ $(x,y)\in A\times B$ ที่ $y=9x$ จงแจกแจงสมาชิกของ $r$`, R`$x=5$ ได้ $y=45$ และ $x=6$ ได้ $y=54$ ทั้งคู่อยู่ใน $B$`, R`$x=7$ ได้ $63$ และ $x=8$ ได้ $72$ ไม่อยู่ใน $B$ จึงตัดทิ้ง`, R`$r=\{(5,45),(6,54)\}$`],
+ trap:R`แทนค่า $x$ แล้วลืมเช็กว่า $y$ ที่ได้ยังอยู่ในเซตหรือเปล่า`},
+{id:'dom', n:'โดเมน เรนจ์ และอินเวอร์สของความสัมพันธ์', s:'โดเมนและเรนจ์', f:[R`\text{ใต้รากที่สอง}\ge 0\qquad \text{ตัวส่วน}\ne 0`, R`r^{-1}=\{(y,x)\mid (x,y)\in r\}`],
+ k:[R`โดเมนคือเซตของตัวหน้า เรนจ์คือเซตของตัวหลัง`, R`โดเมนของ $r^{-1}$ คือเรนจ์ของ $r$ และเรนจ์ของ $r^{-1}$ คือโดเมนของ $r$`, R`หาเรนจ์โดยใช้ความจริงว่ากำลังสอง ค่าสัมบูรณ์ และรากที่สอง ไม่เป็นลบ`],
+ ex:[R`หาโดเมนของ $y=\sqrt{56-7x}$`, R`ต้องมี $56-7x\ge 0$ จะได้ $-7x\ge -56$`, R`หารด้วย $-7$ ต้องกลับเครื่องหมาย ได้ $x\le 8$`, R`โดเมนคือ $(-\infty,8]$`],
+ trap:R`หารหรือคูณอสมการด้วยจำนวนลบ แล้วลืมกลับเครื่องหมาย`},
+{id:'fun', n:'การเป็นฟังก์ชัน และค่าของฟังก์ชัน', s:'ฟังก์ชันและค่า f(x)', f:[R`(x,y_1)\in f\ \text{และ}\ (x,y_2)\in f\ \Rightarrow\ y_1=y_2`],
+ k:[R`ตัวหน้าซ้ำแต่ตัวหลังต่างกัน ไม่เป็นฟังก์ชัน ส่วนตัวหลังซ้ำกันได้`, R`ลากเส้นตั้ง ตัดกราฟไม่เกินหนึ่งจุดทุกเส้น จึงเป็นฟังก์ชัน`, R`ลากเส้นนอน ตัดกราฟไม่เกินหนึ่งจุดทุกเส้น จึงเป็นหนึ่งต่อหนึ่ง`],
+ ex:[R`$f(x)=x^2-8x+9$ จงหา $f(-3)$`, R`ใส่วงเล็บครอบค่าที่แทน $(-3)^2-8(-3)+9$`, R`$=9+24+9=42$`],
+ trap:R`คิด $(-3)^2$ เป็น $-9$ หรือคิด $-8(-3)$ เป็น $-24$ ใส่วงเล็บทุกครั้งที่แทนค่าลบ`},
+{id:'lin', n:'ฟังก์ชันเชิงเส้น', f:[R`f(x)=mx+b`, R`m=\frac{y_2-y_1}{x_2-x_1}\qquad y-y_1=m(x-x_1)`],
+ k:[R`$m$ คือความชัน ค่าที่เปลี่ยนไปเมื่อ $x$ เพิ่มหนึ่งหน่วย ส่วน $b$ คือค่าตอน $x=0$`, R`ขนานกันเมื่อ $m_1=m_2$ ตั้งฉากกันเมื่อ $m_1m_2=-1$`, R`โจทย์ปัญหา ค่าตั้งต้นคือ $b$ และอัตราการเปลี่ยนแปลงต่อหนึ่งหน่วยคือ $m$`],
+ ex:[R`เส้นตรงผ่านจุด $(6,18)$ และ $(9,39)$ จงหาสมการ`, R`$m=\dfrac{39-18}{9-6}=7$`, R`$18=7(6)+b$ ได้ $b=-24$`, R`$y=7x-24$`],
+ trap:R`หาความชันโดยลบสลับลำดับ บนใช้จุดไหนเป็นตัวตั้ง ล่างต้องใช้จุดนั้นด้วย`},
+{id:'quad', n:'ฟังก์ชันกำลังสอง', f:[R`f(x)=ax^2+bx+c=a(x-h)^2+k`, R`h=-\frac{b}{2a}\qquad k=f(h)`],
+ k:[R`จุดยอดคือ $(h,k)$ แกนสมมาตรคือ $x=h$`, R`$a>0$ กราฟหงาย มีค่าต่ำสุด $k$ เรนจ์ $[k,\infty)$`, R`$a<0$ กราฟคว่ำ มีค่าสูงสุด $k$ เรนจ์ $(-\infty,k]$`, R`ตัดแกน $Y$ แทน $x=0$ ส่วนตัดแกน $X$ แก้ $f(x)=0$`],
+ ex:[R`หาค่าสูงสุดของ $f(x)=-x^2+14x-18$`, R`$h=-\dfrac{14}{2(-1)}=7$`, R`$k=f(7)=-49+98-18=31$`, R`ค่าสูงสุดคือ $31$ เกิดที่ $x=7$`],
+ trap:R`โจทย์ถาม “ค่าสูงสุด” แต่ตอบ $h$ ค่าสูงสุดหรือต่ำสุดคือ $k$ ส่วน $h$ บอกว่าเกิดที่ใด`},
+{id:'abs', n:'ค่าสัมบูรณ์ และฟังก์ชันเป็นช่วง', s:'ค่าสัมบูรณ์', f:[R`f(x)=a|x-h|+k`],
+ k:[R`กราฟเป็นรูปตัว V จุดยอด $(h,k)$ ถ้า $a>0$ เปิดขึ้น ถ้า $a<0$ เปิดลง`, R`$|A|=c$ เมื่อ $c>0$ แยกเป็น $A=c$ หรือ $A=-c$`, R`ฟังก์ชันเป็นช่วง ดูก่อนว่า $x$ อยู่ช่วงไหน แล้วใช้สูตรของช่วงนั้นสูตรเดียว`],
+ ex:[R`กราฟของ $y=|x|$ ถูกย้ายจุดยอดไปที่ $(-7,6)$ จงเขียนสมการ`, R`$h=-7$ และ $k=6$`, R`$y=|x-(-7)|+6=|x+7|+6$`, R`เรนจ์คือ $[6,\infty)$`],
+ trap:R`จุดยอดอยู่ที่ $x=-7$ แต่เขียนในสมการเป็น $x-7$ ข้างในต้องเป็น $x+7$`},
+{id:'shift', n:'การเลื่อนและสะท้อนกราฟ', s:'เลื่อนกราฟ', f:[R`y=f(x-h)+k`, R`y=-f(x)\ \text{สะท้อนแกน }X`],
+ k:[R`$f(x-h)$ เลื่อนขวา $h$ และ $f(x+h)$ เลื่อนซ้าย $h$ ข้างในวงเล็บทิศกลับกับเครื่องหมาย`, R`$+k$ ข้างนอกเลื่อนขึ้น และ $-k$ เลื่อนลง ตรงกับเครื่องหมาย`, R`ทำกับจุด: เลื่อนพิกัด $x$ ด้วยค่าข้างใน แล้วนำพิกัด $y$ ไปคิดตามข้างนอก`],
+ ex:[R`จุด $(9,6)$ อยู่บน $y=f(x)$ จงหาจุดที่สอดคล้องกันบน $y=-f(x+4)+7$`, R`$x+4=9$ ได้ $x=5$`, R`$y=-f(9)+7=-6+7=1$`, R`ได้จุด $(5,1)$`],
+ trap:R`เห็น $x+4$ แล้วเลื่อนไปทางขวา ถ้าไม่แน่ใจให้ตั้งข้างในเท่ากับ $x$ เดิมแล้วแก้สมการ`},
+{id:'exp', n:'ฟังก์ชันเอกซ์โพเนนเชียล', s:'เอกซ์โพเนนเชียล', f:[R`y=k\cdot a^x,\quad a>0,\ a\ne 1`],
+ k:[R`เมื่อ $k>0$ ถ้า $a>1$ เป็นฟังก์ชันเพิ่ม ถ้า $0<a<1$ เป็นฟังก์ชันลด`, R`$k$ คือค่าตอน $x=0$ เพราะ $a^0=1$ และทุกครั้งที่ $x$ เพิ่มหนึ่งหน่วย ค่าจะถูกคูณด้วย $a$`, R`แก้สมการ ทำฐานให้เท่ากันก่อน แล้วจับเลขชี้กำลังเท่ากัน`],
+ ex:[R`แก้สมการ $8^x=2^{x+14}$`, R`$8=2^3$ จึงได้ $2^{3x}=2^{x+14}$`, R`$3x=x+14$ ได้ $x=7$`],
+ trap:R`จับเลขชี้กำลังเท่ากันทั้งที่ฐานยังไม่เท่ากัน หรือคูณเลขชี้กำลังเข้าไปไม่ครบทั้งวงเล็บ`},
+{id:'comp', n:'พีชคณิตของฟังก์ชัน และฟังก์ชันประกอบ', s:'ฟังก์ชันประกอบ', f:[R`(fg)(x)=f(x)\cdot g(x)\qquad (g\circ f)(x)=g(f(x))`, R`D_{f/g}=(D_f\cap D_g)\ \text{ที่ตัด }x\text{ ซึ่ง }g(x)=0\text{ ออก}`],
+ k:[R`$g\circ f$ ทำ $f$ ก่อน เพราะ $f$ อยู่ติดกับ $x$`, R`แทนทั้งก้อน ใส่วงเล็บครอบ $f(x)$ ทุกตำแหน่งที่ $g$ มี $x$`, R`โดยทั่วไป $g\circ f\ne f\circ g$`],
+ ex:[R`$f(x)=x$ และ $g(x)=x^2-8x$ จงหาโดเมนของ $\dfrac fg$`, R`$g(x)=x(x-8)=0$ เมื่อ $x=0$ หรือ $x=8$`, R`โดเมนคือ $\mathbb R-\{0,8\}$ ถึงจะตัดทอน $x$ ได้ $0$ ก็ยังใช้ไม่ได้`],
+ trap:R`ตัดทอนเศษส่วนก่อนแล้วค่อยหาโดเมน ต้องหาโดเมนจาก $g(x)$ ตัวเดิมก่อนตัดทอนเสมอ`},
+{id:'inv', n:'อินเวอร์สของฟังก์ชัน', s:'อินเวอร์ส', f:[R`f(a)=b\iff f^{-1}(b)=a`, R`(g\circ f)^{-1}=f^{-1}\circ g^{-1}`],
+ k:[R`หาสูตรของอินเวอร์ส: เขียน $y=f(x)$ สลับ $x$ กับ $y$ แล้วจัดรูปเป็น $y=\ldots$`, R`หาแค่ค่า $f^{-1}(b)$ ให้แก้สมการ $f(x)=b$ ได้เลย ไม่ต้องหาสูตร`, R`$f^{-1}$ เป็นฟังก์ชันก็ต่อเมื่อ $f$ เป็นหนึ่งต่อหนึ่ง`],
+ ex:[R`$f(x)=9x-4$ จงหาอินเวอร์สของ $f$`, R`สลับ $x=9y-4$ ได้ $9y=x+4$`, R`$f^{-1}(x)=\dfrac{x+4}{9}$`, R`ตรวจ $f(2)=14$ และ $f^{-1}(14)=\dfrac{18}9=2$ ตรงกัน`],
+ trap:R`$f^{-1}(x)$ ไม่ใช่ $\dfrac{1}{f(x)}$ เลข $-1$ ตรงนี้ไม่ใช่เลขชี้กำลัง`},
+];
+
+/* c: ตัวเลือกแรกคือคำตอบที่ถูก (หน้าเว็บสลับลำดับให้) อีกข้อความคือเหตุผลที่ผิด | a: คำตอบตัวเลข, w: คำตอบผิดที่พบบ่อย */
+const Q = [
+{id:'rel1',t:'rel',q:R`ถ้า $n(A)=9$ และ $n(B)=1$ จะสร้างความสัมพันธ์จาก $A$ ไป $B$ ได้ต่างกันกี่แบบ`,c:[[R`$512$`],[R`$9$`,R`$9$ เป็นแค่จำนวนสมาชิกของ $A\times B$ ต้องนับสับเซตต่อ`],[R`$18$`,R`ต้องเป็น $2$ ยกกำลัง $9$ ไม่ใช่ $2\times9$`],[R`$81$`,R`ฐานต้องเป็น $2$ เพราะคู่อันดับแต่ละคู่เลือกได้ว่าจะอยู่หรือไม่อยู่`],[R`$1$`,R`$1^9$ คือจำนวนฟังก์ชันจาก $A$ ไป $B$ ไม่ใช่จำนวนความสัมพันธ์`]],s:R`$n(A\times B)=9\cdot1=9$ จำนวนสับเซตคือ $2^9=512$`},
+{id:'rel2',t:'rel',q:R`ถ้า $(4x+6,\ y-9)=(26,\ 5)$ แล้ว $x+y$ เท่ากับเท่าใด`,a:19,w:{1:R`$y-9=5$ ต้องได้ $y=5+9$ ไม่ใช่ $5-9$`},s:R`$4x+6=26$ ได้ $x=5$ และ $y-9=5$ ได้ $y=14$ ดังนั้น $x+y=19$`},
+{id:'rel3',t:'rel',q:R`ให้ $A=\{21,22,23,24\}$, $B=\{26,27,28\}$ และ $r$ คือเซตของ $(x,y)\in A\times B$ ที่ $y=x+5$ จงเลือก $r$ ที่แจกแจงถูกต้อง`,c:[[R`$\{(21,26),(22,27),(23,28)\}$`],[R`$\{(21,26),(22,27),(23,28),(24,29)\}$`,R`$29$ ไม่อยู่ใน $B$ คู่สุดท้ายจึงใช้ไม่ได้`],[R`$\{(26,21),(27,22),(28,23)\}$`,R`สลับตัวหน้ากับตัวหลัง ตัวหน้าคือ $x$`],[R`$\{(21,26),(22,27)\}$`,R`ตกคู่ $(23,28)$ เพราะ $28$ อยู่ใน $B$`],[R`$\{(24,29)\}$`,R`คู่นี้เป็นคู่เดียวที่ใช้ไม่ได้ เพราะ $29$ ไม่อยู่ใน $B$`]],s:R`แทน $x$ ทีละตัวได้ $y=26,27,28,29$ เก็บเฉพาะ $y$ ที่อยู่ใน $B$`},
+{id:'rel4',t:'rel',q:R`ให้ $A=\{7,8,9\}$ คู่อันดับ $(x,y)$ ใน $A\times A$ ที่ $x+y\le 17$ มีกี่คู่`,a:8,u:'คู่',w:{2:R`นับเฉพาะที่ผลบวกเท่ากับ $17$ ต้องนับที่น้อยกว่า $17$ ด้วย`,9:R`$9+9=18$ เกิน $17$ จึงต้องตัดออก`},s:R`$A\times A$ มี $9$ คู่ คู่เดียวที่ผลบวกเกิน $17$ คือ $(9,9)$ จึงเหลือ $8$ คู่`},
+
+{id:'dom1',t:'dom',q:R`โดเมนของ $y=\dfrac{1}{\sqrt{45-9x}}$ คือข้อใด`,c:[[R`$(-\infty,5)$`],[R`$(5,\infty)$`,R`หารด้วย $-9$ แล้วต้องกลับเครื่องหมายอสมการ`],[R`$(-\infty,5]$`,R`รากอยู่ที่ตัวส่วน จึงเป็น $0$ ไม่ได้ ต้องตัด $x=5$ ออก`],[R`$[5,\infty)$`,R`ลืมกลับเครื่องหมายอสมการ และตัวส่วนเป็น $0$ ไม่ได้`],[R`$(-\infty,-5)$`,R`ลองแทน $x=0$ ได้ $\sqrt{45}$ ใช้ได้ ดังนั้น $0$ ต้องอยู่ในโดเมน`]],s:R`$45-9x>0$ ได้ $-9x>-45$ แล้ว $x<5$`},
+{id:'dom2',t:'dom',q:R`โดเมนของ $y=\dfrac{4}{x^2-49}$ คือข้อใด`,c:[[R`$\mathbb R-\{-7,7\}$`],[R`$\mathbb R-\{7\}$`,R`$x^2=49$ มีคำตอบลบด้วย คือ $x=-7$`],[R`$\mathbb R-\{49\}$`,R`ต้องแก้ $x^2-49=0$ ไม่ใช่ $x-49=0$`],[R`$(-7,7)$`,R`ตัวส่วนเป็นลบได้ ขอแค่ไม่เป็น $0$`],[R`$[7,\infty)$`,R`ไม่มีรากที่สอง จึงไม่ต้องบังคับให้เป็นบวก`]],s:R`ตัวส่วน $x^2-49=(x-7)(x+7)\ne0$ ดังนั้น $x\ne7$ และ $x\ne-7$`},
+{id:'dom3',t:'dom',q:R`เรนจ์ของ $y=x^2+7$ คือข้อใด`,c:[[R`$[7,\infty)$`],[R`$(-\infty,\infty)$`,R`นั่นคือโดเมน ค่า $y$ ต่ำกว่า $7$ ไม่ได้`],[R`$(7,\infty)$`,R`เมื่อ $x=0$ ได้ $y=7$ จึงต้องรวม $7$`],[R`$[0,\infty)$`,R`กำลังสองไม่เป็นลบก็จริง แต่ยังต้องบวก $7$`],[R`$(-\infty,7]$`,R`กำลังสองบวกเข้าไปทำให้ค่ามากขึ้น ไม่ใช่น้อยลง`]],s:R`กำลังสองมีค่าอย่างน้อย $0$ ดังนั้น $y\ge7$`},
+{id:'dom4',t:'dom',q:R`ให้ $r=\{(-8,17),(-6,19),(9,17),(4,23)\}$ เซตของตัวหน้าทั้งหมดของ $r^{-1}$ คือข้อใด`,c:[[R`$\{17,19,23\}$`],[R`$\{-8,-6,4,9\}$`,R`นั่นคือตัวหน้าของ $r$ เอง`],[R`$\{17,19\}$`,R`ตกค่า $23$ จากคู่ $(4,23)$`],[R`$\{-17,-19,-23\}$`,R`อินเวอร์สคือสลับตัวหน้ากับตัวหลัง ไม่ใช่เปลี่ยนเครื่องหมาย`],[R`$\{8,6,-9,-4\}$`,R`ต้องเอาตัวหลังของ $r$ ไม่ใช่เปลี่ยนเครื่องหมายตัวหน้า`]],s:R`$r^{-1}=\{(17,-8),(19,-6),(17,9),(23,4)\}$ ตัวหน้าคือ $17,19,23$ ซึ่งเป็นเรนจ์ของ $r$`},
+
+{id:'fun1',t:'fun',q:R`ให้ $r=\{(6,8),(9,7),(k,14)\}$ ค่า $k$ ใดทำให้ $r$ ไม่เป็นฟังก์ชัน`,c:[[R`$k=9$`],[R`$k=8$`,R`$8$ เป็นตัวหลัง ต้องดูว่าตัวหน้าซ้ำหรือไม่`],[R`$k=7$`,R`$7$ เป็นตัวหลัง ต้องดูว่าตัวหน้าซ้ำหรือไม่`],[R`$k=14$`,R`คู่ $(14,14)$ ไม่ทำให้ตัวหน้าซ้ำกับคู่อื่น`],[R`$k=5$`,R`ตัวหน้า $5,6,9$ ไม่ซ้ำกัน จึงยังเป็นฟังก์ชัน`]],s:R`ถ้า $k=9$ ตัวหน้า $9$ จะจับคู่กับทั้ง $7$ และ $14$`},
+{id:'fun2',t:'fun',q:R`ให้ $f(x)=5x^2+7x-6$ จงหาค่าของ $f(-3)$`,a:18,w:{'-72':R`$(-3)^2=9$ เป็นบวก`,60:R`$7(-3)=-21$ เป็นลบ`},s:R`$5(9)+7(-3)-6=45-21-6=18$`},
+{id:'fun3',t:'fun',q:R`ให้ $f(x)=x^2-x$ ค่า $a$ ทั้งหมดที่ทำให้ $f(a)=42$ คือข้อใด`,c:[[R`$a=7$ หรือ $a=-6$`],[R`$a=7$ เท่านั้น`,R`มีอีกคำตอบคือ $-6$ ลองแทนดู $36+6=42$`],[R`$a=-7$ หรือ $a=6$`,R`เครื่องหมายสลับ ลองแทน $6$ ได้ $36-6=30$`],[R`$a=1722$`,R`นั่นคือ $f(42)$ โจทย์ให้ผลลัพธ์เป็น $42$ ไม่ใช่ให้แทน $42$`],[R`$a=42$ หรือ $a=43$`,R`ต้องย้ายข้างให้เป็น $a^2-a-42=0$ ก่อนแยกตัวประกอบ`]],s:R`$a^2-a-42=0$ ได้ $(a-7)(a+6)=0$`},
+{id:'fun4',t:'fun',q:R`กราฟในข้อใดที่เส้นนอนทุกเส้นตัดได้ไม่เกินหนึ่งจุด (หนึ่งต่อหนึ่ง)`,c:[[R`$y=9-4x$`],[R`$y=x^2+6$`,R`$x=5$ และ $x=-5$ ให้ค่าเดียวกัน`],[R`$y=|x-7|$`,R`$x=6$ และ $x=8$ ให้ค่าเดียวกัน`],[R`$y=-8$`,R`ทุก $x$ ให้ค่า $-8$ เหมือนกันหมด`],[R`$y=(x+6)^2$`,R`$x=-5$ และ $x=-7$ ให้ค่าเดียวกัน`]],s:R`เส้นตรงที่ความชันไม่เป็นศูนย์ เส้นนอนตัดได้จุดเดียวเสมอ`},
+
+{id:'lin1',t:'lin',q:R`เส้นตรงที่ผ่านจุด $(-6,9)$ และ $(1,37)$ มีความชันเท่าใด`,a:4,w:{'-4':R`ลบสลับลำดับ ตรวจดูว่า $y$ เพิ่มขึ้นขณะที่ $x$ เพิ่ม`,'0.25':R`กลับเศษส่วน ความชันคือผลต่าง $y$ หารด้วยผลต่าง $x$`},s:R`$m=\dfrac{37-9}{1-(-6)}=\dfrac{28}{7}=4$`},
+{id:'lin2',t:'lin',q:R`ให้ $f(x)=6x+17$ ค่า $x$ ใดทำให้ $f(x)=59$`,a:7,w:{371:R`นั่นคือ $f(59)$ โจทย์ให้ผลลัพธ์เป็น $59$`},s:R`$6x+17=59$ ได้ $6x=42$ ดังนั้น $x=7$`},
+{id:'lin3',t:'lin',q:R`เส้นตรงที่ขนานกับ $y=-5x+8$ และผ่านจุด $(2,7)$ คือข้อใด`,c:[[R`$y=-5x+17$`],[R`$y=-5x+7$`,R`$7$ เป็นค่า $y$ ตอน $x=2$ ไม่ใช่ตอน $x=0$`],[R`$y=\tfrac15x+\tfrac{33}5$`,R`เส้นนี้ตั้งฉาก ไม่ใช่ขนาน`],[R`$y=-5x-3$`,R`$7=-5(2)+b$ ย้ายข้างแล้วต้องบวก ไม่ใช่ลบ`],[R`$y=5x-3$`,R`เส้นขนานต้องความชันเท่ากัน คือ $-5$`]],s:R`$m=-5$ แทน $(2,7)$ ได้ $7=-5(2)+b$ ดังนั้น $b=17$`},
+{id:'lin4',t:'lin',q:R`หนังสือเล่มหนึ่งหนา $378$ หน้า มะลิอ่านวันละ $18$ หน้าเท่ากันทุกวัน อ่านไปกี่วันจึงเหลือ $126$ หน้า`,a:14,u:'วัน',w:{7:R`$126$ คือหน้าที่เหลือ ไม่ใช่หน้าที่อ่านแล้ว`,21:R`นั่นคือจำนวนวันที่อ่านจบเล่ม`,28:R`หน้าที่เหลือลดลง ต้องเป็น $378-18x$`},s:R`หน้าที่เหลือคือ $378-18x=126$ ได้ $18x=252$ ดังนั้น $x=14$`},
+
+{id:'quad1',t:'quad',q:R`จุดยอดของ $y=x^2-14x+43$ คือข้อใด`,c:[[R`$(7,-6)$`],[R`$(-7,190)$`,R`$h=-\frac{b}{2a}=-\frac{-14}{2}=7$ เป็นบวก`],[R`$(7,43)$`,R`$k$ ต้องแทน $x=7$ ลงในสมการ ไม่ใช่ใช้ค่า $c$`],[R`$(7,92)$`,R`ลืมลบ $14(7)=98$`],[R`$(14,43)$`,R`ลืมหาร $2$ ตอนหา $h$`]],s:R`$h=7$ และ $k=49-98+43=-6$`},
+{id:'quad2',t:'quad',q:R`ค่าสูงสุดของ $f(x)=-3x^2+36x-47$ เท่ากับเท่าใด`,a:61,w:{6:R`นั่นคือ $x$ ที่ทำให้เกิดค่าสูงสุด ต้องแทนกลับหา $f(6)$`,'-47':R`นั่นคือจุดตัดแกน $Y$`,277:R`$-3(6)^2=-108$ เป็นลบ`},s:R`$h=-\dfrac{36}{2(-3)}=6$ และ $f(6)=-108+216-47=61$`},
+{id:'quad3',t:'quad',q:R`กราฟ $y=x^2+3x-28$ ตัดแกน $X$ ที่ $x$ เท่ากับข้อใด`,c:[[R`$x=-7$ และ $x=4$`],[R`$x=-4$ และ $x=7$`,R`เครื่องหมายสลับ $(x+7)(x-4)=0$`],[R`$x=-28$`,R`นั่นคือค่า $y$ ที่ตัดแกน $Y$`],[R`$x=4$ เท่านั้น`,R`$x+7=0$ ให้อีกคำตอบคือ $-7$`],[R`ไม่ตัดแกน $X$`,R`$b^2-4ac=121$ เป็นบวก จึงตัดสองจุด`]],s:R`$x^2+3x-28=(x+7)(x-4)=0$`},
+{id:'quad4',t:'quad',q:R`ใช้รั้วยาว $72$ เมตร ล้อมที่ดินรูปสี่เหลี่ยมผืนผ้าทั้งสี่ด้าน พื้นที่มากที่สุดกี่ตารางเมตร`,a:324,u:'ตร.ม.',w:{18:R`นั่นคือความยาวด้าน ต้องหาพื้นที่ต่อ`,1296:R`สองด้านรวมกันได้ $36$ ไม่ใช่ด้านละ $36$`,648:R`ล้อมครบสี่ด้าน กว้างบวกยาวเท่ากับ $36$`},s:R`ให้กว้าง $x$ ยาว $36-x$ พื้นที่ $S=x(36-x)$ จุดยอดที่ $x=18$ ได้ $S=324$`},
+
+{id:'abs1',t:'abs',q:R`รูปตัว V คว่ำนี้มีสมการตามข้อใด`,g:{l:10,f:x=>-Math.abs(x+5)+4,d:'กราฟรูปตัว V คว่ำ จุดยอดที่ (-5, 4) ตัดแกน X ที่ -9 และ -1',p:[[-5,4]]},c:[[R`$y=-|x+5|+4$`],[R`$y=-|x-5|+4$`,R`จุดยอดอยู่ที่ $x=-5$ ข้างในต้องเป็น $x+5$`],[R`$y=|x+5|+4$`,R`กราฟเปิดลง ต้องมีเครื่องหมายลบข้างหน้า`],[R`$y=-|x-4|-5$`,R`สลับ $h$ กับ $k$ จุดยอดคือ $(-5,4)$`],[R`$y=-|x+5|-4$`,R`จุดยอดอยู่เหนือแกน $X$ ค่า $k$ เป็นบวก`]],s:R`จุดยอด $(-5,4)$ และเปิดลง จึงเป็น $y=-|x+5|+4$`},
+{id:'abs2',t:'abs',q:R`กราฟ $y=|x-5|-9$ ตัดแกน $X$ ที่ $x$ เท่ากับข้อใด`,c:[[R`$x=-4$ และ $x=14$`],[R`$x=14$ เท่านั้น`,R`ลืมกรณี $x-5=-9$`],[R`$x=-14$ และ $x=4$`,R`ย้าย $-5$ ข้ามไปต้องเป็นบวก $5$`],[R`$x=5$ และ $x=-9$`,R`นั่นคือพิกัดจุดยอด $(5,-9)$`],[R`$x=-9$ และ $x=9$`,R`ลืมย้าย $5$`]],s:R`$|x-5|=9$ ได้ $x-5=9$ หรือ $x-5=-9$`},
+{id:'abs3',t:'abs',q:R`ให้ $f(x)=\begin{cases}x^2+9 & \text{เมื่อ } x<5\\ 6x-7 & \text{เมื่อ } x\ge5\end{cases}$ จงหา $f(5)+f(-3)$`,a:41,w:{52:R`$x=5$ อยู่ในช่วง $x\ge5$ ต้องใช้ $6x-7$`,'-2':R`$x=-3$ อยู่ในช่วง $x<5$ ต้องใช้ $x^2+9$`},s:R`$f(5)=6(5)-7=23$ และ $f(-3)=9+9=18$ รวมได้ $41$`},
+{id:'abs4',t:'abs',q:R`ที่จอดรถคิด $2$ ชั่วโมงแรกเหมา $45$ บาท หลังจากนั้นชั่วโมงละ $30$ บาท เศษของชั่วโมงคิดเต็มชั่วโมง ถ้าจอด $5$ ชั่วโมง $35$ นาที ต้องจ่ายกี่บาท`,a:165,u:'บาท',w:{135:R`เศษ $35$ นาทีต้องปัดขึ้นเป็นเต็มชั่วโมง`,225:R`$2$ ชั่วโมงแรกอยู่ในราคาเหมาแล้ว`},s:R`เวลาเกินคือ $3$ ชม. $35$ นาที คิดเป็น $4$ ชม. จ่าย $45+4(30)=165$ บาท`},
+
+{id:'shift1',t:'shift',q:R`ขยับกราฟ $y=x^3$ โดยไม่หมุน ให้จุดกำเนิดของกราฟเดิมไปอยู่ที่ $(6,-5)$ สมการใหม่คือข้อใด`,c:[[R`$y=(x-6)^3-5$`],[R`$y=(x+6)^3-5$`,R`ไปทางขวา ข้างในต้องเป็น $x-6$ ลองแทน $x=6$ แล้วข้างในต้องเป็น $0$`],[R`$y=(x-6)^3+5$`,R`พิกัด $y$ ลดลง ต้องลบข้างนอก`],[R`$y=(x+5)^3+6$`,R`สลับแนวนอนกับแนวตั้ง`],[R`$y=(x-5)^3-6$`,R`สลับ $6$ กับ $5$ ตัวข้างในคุมพิกัด $x$`]],s:R`ไปทางขวา $6$ และลง $5$ จึงได้ $y=(x-6)^3-5$`},
+{id:'shift2',t:'shift',q:R`กราฟ $y=\sqrt{x-7}+6$ ต่างจากกราฟ $y=\sqrt{x}$ อย่างไร`,c:[[R`ย้ายไปทางขวา $7$ และขึ้น $6$`],[R`ย้ายไปทางซ้าย $7$ และขึ้น $6$`,R`จุดเริ่มของกราฟอยู่ที่ $x-7=0$ คือ $x=7$ ซึ่งอยู่ทางขวา`],[R`ย้ายไปทางขวา $7$ และลง $6$`,R`$+6$ ข้างนอกคือขึ้น`],[R`ย้ายไปทางขวา $6$ และขึ้น $7$`,R`ตัวเลขใต้รากคุมแนวนอน ตัวเลขข้างนอกคุมแนวตั้ง`],[R`ย้ายไปทางซ้าย $6$ และลง $7$`,R`ตัวเลขใต้รากคุมแนวนอน และทิศผิดทั้งสองแกน`]],s:R`จุดเริ่มต้นของกราฟย้ายจาก $(0,0)$ ไป $(7,6)$`},
+{id:'shift3',t:'shift',q:R`จุด $(5,6)$ อยู่บนกราฟ $y=f(x)$ จุดใดอยู่บนกราฟ $y=f(x+4)-8$ แน่นอน`,c:[[R`$(1,-2)$`],[R`$(9,-2)$`,R`$x+4$ คือเลื่อนซ้าย แก้ $x+4=5$ ได้ $x=1$`],[R`$(1,14)$`,R`$-8$ ข้างนอกคือเลื่อนลง`],[R`$(9,14)$`,R`ผิดทิศทั้งสองแกน`],[R`$(-4,8)$`,R`นั่นคือระยะที่เลื่อน ไม่ใช่พิกัดใหม่ของจุด`]],s:R`$x+4=5$ ได้ $x=1$ และ $y=f(5)-8=6-8=-2$`},
+{id:'shift4',t:'shift',q:R`จุด $(-6,8)$ อยู่บนกราฟ $y=f(x)$ จุดใดอยู่บนกราฟ $y=-f(x)+9$ แน่นอน`,c:[[R`$(-6,1)$`],[R`$(-6,17)$`,R`ลืมสะท้อน ต้องเปลี่ยน $8$ เป็น $-8$ ก่อน`],[R`$(-6,-17)$`,R`ต้องกลับเครื่องหมายก่อน แล้วค่อยบวก $9$`],[R`$(6,1)$`,R`ลบอยู่หน้า $f$ จึงเปลี่ยนเฉพาะ $y$ ไม่เปลี่ยน $x$`],[R`$(6,17)$`,R`$y=-f(x)$ สะท้อนข้ามแกน $X$ ไม่ใช่แกน $Y$`]],s:R`$x$ ไม่เปลี่ยน และ $y=-8+9=1$`},
+
+{id:'exp1',t:'exp',q:R`กราฟในข้อใดมีค่า $y$ ลดลงเรื่อย ๆ เมื่อ $x$ มากขึ้น`,c:[[R`$y=\left(\tfrac59\right)^x$`],[R`$y=6^x$`,R`ฐาน $6$ มากกว่า $1$ ค่าจะเพิ่มขึ้น`],[R`$y=\left(\tfrac74\right)^x$`,R`$\frac74$ มากกว่า $1$`],[R`$y=3\cdot8^x$`,R`ดูที่ฐาน $8$ ซึ่งมากกว่า $1$ เลข $3$ ข้างหน้าเป็นค่าตอน $x=0$`],[R`$y=(0.2)^{-x}$`,R`$(0.2)^{-x}=5^x$ ค่าจะเพิ่มขึ้น`]],s:R`ฐาน $\frac59$ อยู่ระหว่าง $0$ กับ $1$`},
+{id:'exp2',t:'exp',q:R`จงแก้สมการ $49^{x+7}=343^{x-1}$ ค่า $x$ เท่ากับเท่าใด`,a:17,w:{8:R`ต้องคูณเลขชี้กำลังเข้าไปทั้งวงเล็บ $2(x+7)$ และ $3(x-1)$`,'-17':R`ตรวจการย้ายข้าง $2x+14=3x-3$`},s:R`$7^{2(x+7)}=7^{3(x-1)}$ ได้ $2x+14=3x-3$ ดังนั้น $x=17$`},
+{id:'exp3',t:'exp',q:R`ให้ $f(x)=k\cdot a^x$ ถ้า $f(0)=7$ และ $f(1)=35$ แล้ว $f(2)$ เท่ากับเท่าใด`,a:175,w:{63:R`ฟังก์ชันนี้เพิ่มด้วยการคูณ ไม่ใช่บวกครั้งละ $28$`},s:R`$k=7$ และ $7a=35$ ได้ $a=5$ ดังนั้น $f(2)=35\cdot5=175$`},
+{id:'exp4',t:'exp',q:R`ตัดกระดาษหนึ่งแผ่นเป็น $3$ ชิ้น แล้วนำทุกชิ้นมาตัดเป็น $3$ ชิ้นอีก ทำแบบนี้ครบ $6$ รอบ จะมีกระดาษกี่ชิ้น`,a:729,u:'ชิ้น',w:{18:R`แต่ละรอบคูณ $3$ ไม่ใช่บวก $3$`,216:R`สลับฐานกับเลขชี้กำลัง ต้องเป็น $3^6$ ไม่ใช่ $6^3$`,243:R`นับรอบขาดไปหนึ่งรอบ`},s:R`คูณ $3$ ทั้งหมด $6$ ครั้ง ได้ $3^6=729$`},
+
+{id:'comp1',t:'comp',q:R`ให้ $f(x)=4x+7$ และ $g(x)=x^2-6$ จงหา $(fg)(3)+(f-g)(-3)$`,a:49,w:{14:R`$fg$ คือคูณ ไม่ใช่บวก`,65:R`$f(-3)-g(-3)=-5-3=-8$ ไม่ใช่ $8$`},s:R`$(fg)(3)=19\cdot3=57$ และ $(f-g)(-3)=-5-3=-8$ รวมได้ $49$`},
+{id:'comp2',t:'comp',q:R`ให้ $f(x)=\sqrt{x+8}$ และ $g(x)=x-5$ โดเมนของ $\dfrac fg$ คือข้อใด`,c:[[R`$[-8,5)\cup(5,\infty)$`],[R`$[-8,\infty)$`,R`ยังไม่ได้ตัด $x=5$ ที่ทำให้ตัวส่วนเป็น $0$`],[R`$\mathbb R-\{5\}$`,R`ลืมเงื่อนไขใต้ราก $x+8\ge0$`],[R`$(-8,5)\cup(5,\infty)$`,R`รากอยู่ที่ตัวเศษ ใต้รากเป็น $0$ ได้ จึงรวม $-8$`],[R`$(5,\infty)$`,R`ค่าอย่าง $x=1$ ก็ใช้ได้ $\frac{\sqrt9}{-4}$ เป็นจำนวนจริง`]],s:R`$x+8\ge0$ ได้ $x\ge-8$ และตัด $x=5$ ออก`},
+{id:'comp3',t:'comp',q:R`ให้ $f(x)=6x+5$ และ $g(x)=x^2-7$ แล้ว $(g\circ f)(x)$ คือข้อใด`,c:[[R`$36x^2+60x+18$`],[R`$6x^2-37$`,R`ลำดับสลับกัน ข้อนี้ทำ $g$ ก่อน $f$`],[R`$36x^2+18$`,R`$(6x+5)^2$ ต้องมีพจน์กลาง $60x$`],[R`$36x^2+30x+18$`,R`พจน์กลางคือสองเท่าของ $6x\cdot5$`],[R`$6x^3+5x^2-42x-35$`,R`นั่นคือผลคูณ $(fg)(x)$`]],s:R`$g(6x+5)=(6x+5)^2-7=36x^2+60x+18$`},
+{id:'comp4',t:'comp',q:R`ให้ $f=\{(5,27),(6,38),(7,49)\}$ และ $g=\{(27,8),(38,9),(56,4)\}$ แล้ว $g\circ f$ คือข้อใด`,c:[[R`$\{(5,8),(6,9)\}$`],[R`$\{(5,8),(6,9),(7,4)\}$`,R`$f(7)=49$ แต่ $49$ ไม่อยู่ในโดเมนของ $g$`],[R`$\{(27,8),(38,9)\}$`,R`ตัวหน้าต้องเป็น $x$ ของ $f$ คือ $5$ และ $6$`],[R`$\{(8,5),(9,6)\}$`,R`สลับตัวหน้ากับตัวหลัง`],[R`$\{(5,8)\}$`,R`ตกคู่ $6\to38\to9$`]],s:R`$5\to27\to8$ และ $6\to38\to9$ ส่วน $7\to49$ ไปต่อไม่ได้`},
+
+{id:'inv1',t:'inv',q:R`อินเวอร์สของ $f(x)=8-7x$ คือข้อใด`,c:[[R`$\dfrac{8-x}{7}$`],[R`$\dfrac{x-8}{7}$`,R`$x=8-7y$ ได้ $7y=8-x$ ระวังเครื่องหมาย`],[R`$\dfrac{1}{8-7x}$`,R`$f^{-1}$ ไม่ใช่ส่วนกลับของ $f$`],[R`$\dfrac{x+8}{7}$`,R`ลองตรวจ $f(2)=-6$ ดังนั้น $f^{-1}(-6)$ ต้องได้ $2$`],[R`$8+7x$`,R`ต้องสลับ $x$ กับ $y$ แล้วแก้หา $y$ ไม่ใช่แค่เปลี่ยนเครื่องหมาย`]],s:R`$x=8-7y$ ได้ $7y=8-x$ ดังนั้น $y=\dfrac{8-x}{7}$`},
+{id:'inv2',t:'inv',q:R`ให้ $f(x)=8x+29$ จงหา $f^{-1}(-27)$`,a:-7,w:{'-187':R`นั่นคือ $f(-27)$ ต้องแก้ $f(x)=-27$`,'0.25':R`ย้าย $29$ ข้ามไปต้องเป็นลบ`},s:R`$8x+29=-27$ ได้ $8x=-56$ ดังนั้น $x=-7$`},
+{id:'inv3',t:'inv',q:R`ให้ $f(x)=\dfrac{4x+6}{x-7}$ เมื่อ $x\ne7$ จงหา $f^{-1}(6)$`,a:24,w:{'-24':R`ตรวจการย้ายข้าง $4x+6=6x-42$`,'6.5':R`ต้องคูณ $6$ เข้าไปทั้งวงเล็บ $6(x-7)=6x-42$`},s:R`$\dfrac{4x+6}{x-7}=6$ ได้ $4x+6=6x-42$ ดังนั้น $x=24$`},
+{id:'inv4',t:'inv',q:R`ให้ $f(x)=x+9$ และ $g(x)=6x$ จงหา $(g\circ f)^{-1}(84)$`,a:5,w:{558:R`นั่นคือ $(g\circ f)(84)$ ต้องแก้ $(g\circ f)(x)=84$`},s:R`$6(x+9)=84$ ได้ $x+9=14$ ดังนั้น $x=5$`},
+];
+
+/* โจทย์แสดงวิธีทำ */
+const W = [
+{id:'w1',n:'สร้างสมการพาราโบลาจากจุดยอด',q:R`พาราโบลารูปหนึ่งมีจุดยอดที่ $(-4,-5)$ และผ่านจุด $(-3,-2)$`,p:[
+ [R`หาสมการในรูป $y=a(x-h)^2+k$`,R`$y=a(x+4)^2-5$ แทน $(-3,-2)$ ได้ $-2=a-5$ ดังนั้น $a=3$ สมการคือ $y=3(x+4)^2-5$`],
+ [R`กระจายให้อยู่ในรูป $y=ax^2+bx+c$`,R`$y=3(x^2+8x)+48-5=3x^2+24x+43$`],
+ [R`หาจุดบนกราฟที่สมมาตรกับ $(-3,-2)$`,R`แกนสมมาตรคือ $x=-4$ จุด $(-3,-2)$ ห่างไปทางขวาหนึ่งหน่วย จุดสมมาตรจึงเป็น $(-5,-2)$`],
+ [R`ร่างกราฟในกระดาษก่อน แล้วเปิดเทียบ`,R`ลงจุดยอด จุดสมมาตรทั้งสอง และจุดที่ $x=-6$ กับ $x=-2$ ซึ่งได้ $y=7$ แล้วลากเส้นโค้งเรียบ`,{l:8,f:x=>3*(x+4)**2-5,d:'พาราโบลาหงาย จุดยอด (-4, -5) ผ่าน (-3, -2) และ (-5, -2)',p:[[-4,-5],[-3,-2],[-5,-2],[-6,7],[-2,7]]}]]},
+{id:'w2',n:'เทียนที่กำลังละลาย',q:R`เทียนเล่มหนึ่งสั้นลงด้วยอัตราคงที่ จุดไปแล้ว $3$ ชั่วโมงยาว $24$ เซนติเมตร จุดไปแล้ว $7$ ชั่วโมงยาว $8$ เซนติเมตร`,p:[
+ [R`เขียนความยาวเทียน $L(t)$ เมื่อจุดไปแล้ว $t$ ชั่วโมง`,R`$m=\dfrac{8-24}{7-3}=-4$ แทน $t=3$ ได้ $24=-4(3)+b$ ดังนั้น $b=36$ และ $L(t)=36-4t$`],
+ [R`ก่อนจุด เทียนยาวเท่าใด`,R`$L(0)=36$ เซนติเมตร`],
+ [R`เทียนหมดเล่มเมื่อใด และ $t$ มีค่าได้ในช่วงใด`,R`$36-4t=0$ ได้ $t=9$ ชั่วโมง ดังนั้น $0\le t\le9$`]]},
+{id:'w3',n:'มูลค่าที่ลดลงทุกปี',q:R`เครื่องจักรมีมูลค่า $V(n)=90{,}000\,(0.7)^n$ บาท เมื่อใช้งานไป $n$ ปี`,p:[
+ [R`มูลค่าลดลงปีละกี่เปอร์เซ็นต์`,R`แต่ละปีเหลือ $0.7$ เท่าของปีก่อน คือเหลือ $70\%$ จึงลดลงปีละ $30\%$`],
+ [R`ใช้งานไป $2$ ปี มูลค่าเหลือเท่าใด`,R`$90{,}000\times0.7\times0.7=44{,}100$ บาท`],
+ [R`สิ้นปีที่เท่าใด มูลค่าจึงต่ำกว่า $35{,}000$ บาทเป็นครั้งแรก`,R`สิ้นปีที่ $3$ เหลือ $44{,}100\times0.7=30{,}870$ บาท ซึ่งต่ำกว่า $35{,}000$ เป็นครั้งแรก`]]},
+{id:'w4',n:'อินเวอร์สกับฟังก์ชันประกอบ',q:R`ให้ $f(x)=\dfrac{5x+9}{4}$ และ $g(x)=x^2+8$`,p:[
+ [R`เขียน $f(g(x))$ ในรูปอย่างง่าย`,R`$f(x^2+8)=\dfrac{5(x^2+8)+9}{4}=\dfrac{5x^2+49}{4}$`],
+ [R`หา $g(f(-1))$`,R`$f(-1)=\dfrac{-5+9}{4}=1$ และ $g(1)=9$`],
+ [R`หาค่า $x$ ที่ทำให้ $f^{-1}(x)=3$`,R`$f^{-1}(x)=3$ หมายถึง $x=f(3)=\dfrac{24}{4}=6$`],
+ [R`หาสูตรของอินเวอร์สของ $f$ แล้วใช้ตรวจคำตอบข้อก่อนหน้า`,R`$x=\dfrac{5y+9}{4}$ ได้ $4x-9=5y$ อินเวอร์สคือ $y=\dfrac{4x-9}{5}$ แทน $x=6$ ได้ $\dfrac{24-9}5=3$ ตรงกัน`]]},
+];
+
+/* ชุดจับเวลา */
+const M = [
+{id:'m1',t:'rel',q:R`ถ้า $n(A)=5$ และ $n(A\times B)=35$ แล้ว $n(B)$ เท่ากับเท่าใด`,a:7,w:{30:R`จำนวนสมาชิกของผลคูณคาร์ทีเซียนมาจากการคูณ ไม่ใช่บวก`,175:R`$35$ คือผลคูณแล้ว ต้องหารด้วย $5$`},s:R`$5\cdot n(B)=35$ ได้ $n(B)=7$`},
+{id:'m2',t:'dom',q:R`โดเมนของ $y=\sqrt{4x+28}$ คือข้อใด`,c:[[R`$[-7,\infty)$`],[R`$(-\infty,-7]$`,R`หารด้วย $4$ ซึ่งเป็นบวก ไม่ต้องกลับเครื่องหมาย`],[R`$[7,\infty)$`,R`ย้าย $28$ ข้ามไปต้องเป็น $-28$`],[R`$(-7,\infty)$`,R`ใต้รากเป็น $0$ ได้`],[R`$[0,\infty)$`,R`ใต้รากทั้งก้อนต้องไม่เป็นลบ ไม่ใช่เฉพาะ $x$`]],s:R`$4x+28\ge0$ ได้ $x\ge-7$`},
+{id:'m3',t:'fun',q:R`เส้นตั้ง $x=8$ ตัดกราฟของความสัมพันธ์ $s$ ได้ $3$ จุด ข้อใดสรุปถูกต้องแน่นอน`,c:[[R`$s$ ไม่เป็นฟังก์ชัน`],[R`$s$ เป็นฟังก์ชัน`,R`$x=8$ จับคู่กับ $y$ ถึงสามค่า จึงไม่เป็นฟังก์ชัน`],[R`$s$ เป็นฟังก์ชันหนึ่งต่อหนึ่ง`,R`ต้องเป็นฟังก์ชันก่อน จึงจะเป็นหนึ่งต่อหนึ่งได้`],[R`$8$ ไม่อยู่ในโดเมนของ $s$`,R`เส้นตั้งตัดกราฟได้ แสดงว่า $8$ อยู่ในโดเมน`],[R`เรนจ์ของ $s$ มีสมาชิก $3$ ตัวพอดี`,R`รู้แค่ค่าที่ $x=8$ ค่า $x$ อื่นอาจให้ $y$ เพิ่มอีก`]],s:R`ตัวหน้า $8$ จับคู่กับตัวหลังมากกว่าหนึ่งค่า`},
+{id:'m4',t:'fun',q:R`ให้ $f(x)=-x^2+6x+8$ จงหาค่าของ $f(-5)$`,a:-47,w:{3:R`ยกกำลังก่อนแล้วจึงใส่ลบ พจน์แรกต้องติดลบ`},s:R`$-(-5)^2+6(-5)+8=-47$`},
+{id:'m5',t:'lin',q:R`เส้นตรงที่ผ่านจุด $(7,5)$ และ $(9,-1)$ ตัดแกน $Y$ ที่ $y$ เท่ากับเท่าใด`,a:26,w:{'-3':R`นั่นคือความชัน ต้องหา $b$ ต่อ`},s:R`$m=\dfrac{-1-5}{9-7}=-3$ แล้ว $5=-3(7)+b$ ได้ $b=26$`},
+{id:'m6',t:'quad',q:R`ร้านขนมได้กำไร $P(x)=-x^2+28x-75$ บาท เมื่อขาย $x$ ชิ้น กำไรสูงสุดกี่บาท`,a:121,u:'บาท',w:{14:R`นั่นคือจำนวนชิ้นที่ขาย ต้องแทนกลับหากำไร`},s:R`$h=14$ และ $P(14)=-196+392-75=121$`},
+{id:'m7',t:'abs',q:R`สมการ $|x-9|=17$ มีสองคำตอบ คำตอบที่น้อยกว่าคือเท่าใด`,a:-8,w:{26:R`นั่นคือคำตอบที่มากกว่า`,8:R`$x-9=-17$ ได้ค่าติดลบ`},s:R`$x-9=-17$ ได้ $x=-8$ ส่วนอีกกรณีได้ $x=26$`},
+{id:'m8',t:'shift',q:R`จุด $(8,-9)$ อยู่บน $y=f(x)$ จุดใดอยู่บน $y=f(x-6)+5$ แน่นอน`,c:[[R`$(14,-4)$`],[R`$(2,-4)$`,R`$x-6$ คือเลื่อนขวา แก้ $x-6=8$`],[R`$(14,-14)$`,R`$+5$ ข้างนอกคือเลื่อนขึ้น`],[R`$(2,-14)$`,R`ผิดทิศทั้งสองแกน`],[R`$(-6,5)$`,R`นั่นคือตัวเลขในสมการ ไม่ใช่พิกัดใหม่ของจุด`]],s:R`$x-6=8$ ได้ $x=14$ และ $y=-9+5=-4$`},
+{id:'m9',t:'exp',q:R`จงแก้สมการ $36^x=6^{x+19}$ ค่า $x$ เท่ากับเท่าใด`,a:19,w:{'-19':R`ตรวจการย้ายข้าง $2x=x+19$`},s:R`$6^{2x}=6^{x+19}$ ได้ $2x=x+19$ ดังนั้น $x=19$`},
+{id:'m10',t:'comp',q:R`ให้ $f(x)=x$ และ $g(x)=\sqrt{x-9}$ โดเมนของ $\dfrac fg$ คือข้อใด`,c:[[R`$(9,\infty)$`],[R`$[9,\infty)$`,R`$g(9)=0$ อยู่ที่ตัวส่วน จึงต้องตัด $9$ ออก`],[R`$\mathbb R-\{9\}$`,R`ถ้า $x$ น้อยกว่า $9$ ใต้รากจะติดลบ`],[R`$(-\infty,9)$`,R`ใต้รากต้องเป็นบวก คือ $x$ มากกว่า $9$`],[R`$[0,\infty)$`,R`ต้องดูใต้รากทั้งก้อน $x-9$ ไม่ใช่เฉพาะ $x$`]],s:R`$x-9\ge0$ และ $\sqrt{x-9}\ne0$ ดังนั้น $x>9$`},
+{id:'m11',t:'comp',q:R`ให้ $f(x)=x^2+6$ และ $g(x)=x-7$ จงหา $(f\circ g)(8)-(g\circ f)(8)$`,a:-56,w:{56:R`สลับลำดับ $f\circ g$ ต้องทำ $g$ ก่อน`},s:R`$f(g(8))=f(1)=7$ และ $g(f(8))=g(70)=63$ ได้ $7-63=-56$`},
+{id:'m12',t:'inv',q:R`ให้ $f(x)=\dfrac{7x-6}{9}$ จงหา $f^{-1}(4)$`,a:6,w:{},s:R`$7x-6=36$ ได้ $7x=42$ ดังนั้น $x=6$`},
+];
+{
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+/* ข้อความที่มี $...$ แปลงเป็นสมการ ถ้าโหลด KaTeX ไม่ได้จะแสดงเป็นข้อความ */
+const tex=m=>window.katex?katex.renderToString(m,{throwOnError:false}):'<i>'+esc(m)+'</i>';
+const T=s=>s.split('$').map((p,i)=>i%2?tex(p):esc(p)).join('');
+const KEY='m4-midterm-v2',LET=['ก','ข','ค','ง','จ'];
+let S={a:{},o:{},cur:'rel',n:0,t:null,lab:{k:0,a:1,h:4,v:-5},d:{}};
+const load=d=>{if(d&&d.a)S={...S,...d}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* กราฟ */
+function plot(f,o={}){
+ const L=o.l||6,W=360,u=W/(2*L),X=x=>W/2+x*u,Y=y=>W/2-y*u,c=o.hero;
+ const grid=c?'#4355dd':'var(--line)',ax=c?'#fff':'var(--ink)';let s='';
+ for(let i=-L;i<=L;i++)s+=`<path d="M${X(i)} 0V${W}M0 ${Y(i)}H${W}" stroke="${grid}" stroke-width="1"/>`;
+ s+=`<path d="M0 ${W/2}H${W}M${W/2} 0V${W}" stroke="${ax}" stroke-width="1.6"/>`;
+ for(let i=-L+1;i<L;i++)if(i&&(L<8||i%2===0))s+=`<text x="${X(i)}" y="${W/2+14}" text-anchor="middle">${i}</text><text x="${W/2-6}" y="${Y(i)+4}" text-anchor="end">${i}</text>`;
+ s+=`<text x="${W-9}" y="${W/2-7}">X</text><text x="${W/2+7}" y="13">Y</text>`;
+ const path=(g,st)=>{let d='',on=false;for(let i=0;i<=480;i++){const x=-L+i*2*L/480,y=g(x);if(Math.abs(y)>L+1){on=false;continue}d+=(on?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);on=true}return `<path d="${d}" fill="none" ${st}/>`};
+ if(o.base)s+=path(o.base,'stroke="#b8c1ff" stroke-width="2" stroke-dasharray="5 6"');
+ s+=path(f,`stroke="${c?'#fff':'var(--link)'}" stroke-width="${c?4:3}" stroke-linejoin="round"`);
+ for(const [x,y] of o.p||[]){const r=x>L-3;s+=`<circle cx="${X(x)}" cy="${Y(y)}" r="${c?7:5}" fill="var(--hot)"/>`;if(o.tag!==false)s+=`<text class="pt" x="${X(x)+(r?-9:9)}" y="${Y(y)+(y<-L+1||y>0?-9:18)}" text-anchor="${r?'end':'start'}">(${x}, ${y})</text>`}
+ return `<svg class="g" viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(o.d||'กราฟ')}" style="font:${c?12:13}px Anuphan,sans-serif;fill:${c?'#fff':'var(--ink)'}"><style>.pt{font-weight:700;font-size:15px;paint-order:stroke;stroke:${c?'#2336c4':'var(--bg)'};stroke-width:4px}</style>${s}</svg>`}
+
+/* กราฟเลื่อนได้ */
+const sg=(n,z)=>n===0?z:(n>0?'+':'-')+Math.abs(n);
+function lab(){const {k,a,h,v}=S.lab,b=k?Math.abs:x=>x*x,co=a===1?'':a===-1?'-':a,inn=h===0?'x':'x'+sg(-h,'');
+ $('pick').innerHTML=['พาราโบลา','ค่าสัมบูรณ์'].map((n,i)=>`<button id="pk${i}" data-k="${i}" aria-pressed="${k===i}">${n}</button>`).join('');
+ $('eq').innerHTML=tex(k?`y=${co}|${inn}|${sg(v,'')}`:`y=${co}${h?`(${inn})`:'x'}^2${sg(v,'')}`);
+ $('plot').innerHTML=plot(x=>a*b(x-h)+v,{hero:1,l:8,base:b,p:[[h,v]],d:`กราฟจุดยอด (${h}, ${v})`});
+ $('ctl').innerHTML=[['a','เปิด (a)',a],['h','ซ้าย–ขวา (h)',h],['v','ขึ้น–ลง (k)',v]].map(([i,n,x])=>`<div><button id="${i}m" data-c="${i}" data-s="-1" aria-label="ลด ${n}">−</button><span>${n}<br><b>${x}</b></span><button id="${i}p" data-c="${i}" data-s="1" aria-label="เพิ่ม ${n}">+</button></div>`).join('');
+ const mv=[h?`เลื่อน${h>0?'ขวา':'ซ้าย'} ${Math.abs(h)}`:'',v?`${v>0?'ขึ้น':'ลง'} ${Math.abs(v)}`:''].filter(Boolean).join(' ')||'ไม่เลื่อน';
+ $('say').innerHTML=`${mv} · เรนจ์ `+tex(a>0?`[${v},\\infty)`:`(-\\infty,${v}]`)}
+function bindLab(){$('pick').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.lab.k=+b.dataset.k;lab();$(b.id).focus();save()};
+$('ctl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;const st=c==='a'?[-3,-2,-1,1,2,3]:[-6,-5,-4,0,4,5,6],n=st[st.indexOf(S.lab[c])+ +b.dataset.s];if(n!=null)S.lab[c]=n;lab();$(b.id).focus();save()};}
+
+/* สรุป: แตะเปิดทีละหัวข้อ */
+const sum=()=>$('sum').innerHTML=TOPICS.map(t=>`<details id="s-${t.id}"><summary>${t.n}</summary><div><div class="fm">${t.f.flatMap(f=>f.split('\\qquad')).map(f=>`<div>${tex(f)}</div>`).join('')}</div><ul>${t.k.map(k=>`<li>${T(k)}</li>`).join('')}</ul>${t.id==='shift'?'<div class="lab"><div class="pick" id="pick"></div><div class="eq" id="eq"></div><div id="plot"></div><div class="ctl" id="ctl"></div><p class="say" id="say" aria-live="polite"></p></div>':''}
+<div class="ex"><b>ตัวอย่าง</b> ${T(t.ex[0])}<ol>${t.ex.slice(1).map(x=>`<li>${T(x)}</li>`).join('')}</ol></div><p class="trap">พลาดบ่อย: ${T(t.trap)}</p><button class="more go" data-go="${t.id}">ฝึกหัวข้อนี้</button></div></details>`).join('');
+
+/* คำถาม */
+const order=q=>{let h=7;for(const c of q.id)h=(h*31+c.charCodeAt(0))%9973;const a=q.c.map((_,i)=>i);for(let i=a.length-1;i>0;i--){h=(h*137+29)%9973;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const num=s=>{s=String(s).trim().replace(/[−–]/g,'-').replace(/[,\s]/g,'').replace(/^x=/i,'');const m=/^([+-]?\d+(?:\.\d+)?)\/([+-]?\d+(?:\.\d+)?)$/.exec(s);if(m)return +m[2]?m[1]/m[2]:NaN;return /^[+-]?(\d+\.?\d*|\.\d+)$/.test(s)?+s:NaN};
+const right=(q,v)=>v!=null&&v!==''&&(q.c?v===0:Math.abs(num(v)-q.a)<1e-6);
+const why=(q,v)=>{if(q.c)return q.c[v][1];const n=num(v);for(const k in q.w||{})if(Math.abs(n-k)<1e-6)return q.w[k];return ''};
+/* live: ตอบแล้วเฉลยทันที, exam: เก็บคำตอบไว้ก่อน, done: เฉลยแล้ว */
+function card(q,i,v,mode){const ans=v!=null&&v!=='',show=mode==='done'||mode==='live'&&ans,ok=right(q,v);
+ const body=q.c?`<div class="ch">${order(q).map((o,j)=>`<button id="${q.id}-${o}" data-q="${q.id}" data-v="${o}" ${show?'disabled':''} class="${show?(o===0?'r':o===v?'x':''):o===v?'sel':''}"${mode==='exam'?` aria-pressed="${o===v}"`:''}><b>${LET[j]}.</b><span>${T(q.c[o][0])}</span></button>`).join('')}</div>`
+ :`<form class="fill" data-q="${q.id}"><label for="i-${q.id}">ตอบ</label><input id="i-${q.id}" autocomplete="off" autocapitalize="off" value="${esc(String(v??S.d[q.id]??'')).replace(/"/g,'&quot;')}" ${show?'disabled':''}> ${q.u||''} ${mode==='live'&&!show?'<button class="go">ตรวจ</button>':''}</form><p class="err" id="e-${q.id}" role="status"></p>`;
+ let fb='';if(show){const w=ans&&!ok?why(q,v):'';fb=`<div class="fb ${ok?'y':'n'}" role="status"><p><b>${ok?'ถูกต้อง':ans?'ยังไม่ถูก':'ไม่ได้ตอบ'}</b> ${w?T(w):''}</p><p>${q.c?'':`คำตอบคือ ${T('$'+q.a+'$')} ${q.u||''}</p><p>`}${T(q.s)}</p>${mode==='live'?`<button data-again="${q.id}">ทำข้อนี้ใหม่</button>`:''}</div>`}
+ return `<article class="q" id="q-${q.id}"><p><span class="no">${i+1}.</span>${T(q.q)}</p>${q.g?plot(q.g.f,{...q.g,tag:false}):''}${body}${fb}</article>`}
+
+const isOk=q=>right(q,S.a[q.id]),wrong=()=>Q.filter(q=>S.a[q.id]!=null&&!isOk(q));
+let wl=[],arm=0;
+const list=()=>S.cur==='wrong'?Q.filter(q=>wl.includes(q.id)):Q.filter(q=>q.t===S.cur);
+/* แบบฝึก: แสดงทีละข้อ */
+function prac(){const l=list(),n=S.n=Math.max(0,Math.min(S.n||0,l.length-1)),q=l[n],i=TOPICS.findIndex(t=>t.id===S.cur),nx=i>=0&&TOPICS[i+1];
+ $('topic').innerHTML=TOPICS.map((t,k)=>{const m=Q.filter(q=>q.t===t.id);return `<option value="${t.id}">${k+1}. ${t.s||t.n} (ถูก ${m.filter(isOk).length}/${m.length})</option>`}).join('')+`<option value="wrong">ข้อที่ยังผิด (${wrong().length})</option>`;$('topic').value=S.cur;
+ $('dots').innerHTML=l.length?`<div class="dots ${l.length>5?'many':''}">${l.map((q,k)=>`<button id="d${k}" data-n="${k}" class="${S.a[q.id]==null?'':isOk(q)?'r':'x'}" ${k===n?'aria-current="true"':''} aria-label="ข้อ ${k+1}">${k+1}</button>`).join('')}</div>`:'';
+ $('qs').innerHTML=(q?card(q,n,S.a[q.id],'live'):'<p style="margin-top:20px">ยังไม่มีข้อที่ผิดค้างอยู่ เลือกหัวข้ออื่นได้เลย</p>')
+ +(q?`<div class="step">${n?'<button data-n="'+(n-1)+'">ข้อก่อน</button>':''}${n<l.length-1?'<button class="go" data-n="'+(n+1)+'">ข้อถัดไป</button>':nx?`<button class="go" data-go="${nx.id}">หัวข้อถัดไป</button>`:'<button class="go" data-view="written">ไปเขียนแสดงวิธีทำ</button>'}</div>`:'')
+ +`<p style="margin-top:18px;color:var(--mut)">ทำถูกแล้ว <b id="tot">${Q.filter(isOk).length} จาก ${Q.length} ข้อ</b></p><button class="link" id="reset">ล้างคำตอบทั้งหมด</button>`;arm=0}
+function setT(t,n=0){S.cur=t;S.n=n;if(t==='wrong')wl=wrong().map(q=>q.id);prac();save()}
+$('topic').onchange=e=>setT(e.target.value);
+$('dots').onclick=e=>{const b=e.target.closest('button');if(b){S.n=+b.dataset.n;prac();save();$('d'+S.n).focus()}};
+$('qs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.q){S.a[d.q]=+d.v;prac();save();$('q-'+d.q).querySelector('.fb').scrollIntoView({block:'nearest'})}
+ else if(d.again){delete S.a[d.again];delete S.d[d.again];prac();save()}
+ else if(d.n){S.n=+d.n;prac();save();scrollTo(0,0)}
+ else if(b.id==='reset'){if(!arm){arm=1;b.textContent='แตะอีกครั้งเพื่อล้างทั้งหมด';return}S.a={};S.d={};setT(S.cur==='wrong'?'rel':S.cur)}};
+$('qs').onsubmit=e=>{e.preventDefault();const id=e.target.dataset.q,v=$('i-'+id).value;if(isNaN(num(v))){$('e-'+id).textContent='พิมพ์เป็นตัวเลขหรือเศษส่วน เช่น -3 หรือ 3/4';return}S.a[id]=v;prac();save()};
+$('qs').oninput=e=>{S.d[e.target.id.slice(2)]=e.target.value;save()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-view]');if(!b)return;if(b.dataset.go)setT(b.dataset.go);const v=b.dataset.view||'practice';if(location.hash==='#'+v)scrollTo(0,0);else location.hash=v});
+
+/* เปลี่ยนหน้าตามเมนู */
+const VIEWS=['home','summary','practice','written','timed','game'];
+function route(){let v=location.hash.slice(1);if(v==='plan'||v==='last')v='home';if(!VIEWS.includes(v))v='home';for(const x of VIEWS)$('v-'+x).hidden=x!==v;
+ for(const a of document.querySelectorAll('nav a'))a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');$('when').hidden=v!=='home';scrollTo(0,0)}
+addEventListener('hashchange',route);
+const goSum=d=>{d.open=true;location.hash='summary';setTimeout(()=>d.scrollIntoView(),60)};
+
+/* แสดงวิธีทำ */
+const wr=()=>$('wr').innerHTML=W.map(w=>`<article class="w"><h3>${w.n}</h3><p>${T(w.q)}</p><ol>${w.p.map(([q,s,g],i)=>{const k=w.id+i,o=S.o[k];return `<li>${T(q)}<br><button id="${k}" data-o="${k}" aria-expanded="${!!o}">${o?'ซ่อนเฉลย':'ดูเฉลย'}</button>${o?`<div class="fb y">${T(s)}${g?plot(g.f,g):''}</div>`:''}</li>`}).join('')}</ol></article>`).join('');
+$('wr').onclick=e=>{const k=e.target.closest('button')?.dataset.o;if(!k)return;S.o[k]=!S.o[k];wr();$(k).focus();save()};
+
+/* จับเวลา: เก็บเวลาสิ้นสุดจริง รีเฟรชแล้วทำต่อได้ */
+const DUR=25*60e3;let tick=0;
+const left=()=>Math.max(0,S.t.end-Date.now()),mm=ms=>{const s=Math.ceil(ms/1000);return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
+const cnt=()=>M.filter(q=>S.t.a[q.id]!=null&&S.t.a[q.id]!=='').length;
+function bar(){if(!S.t||S.t.done)return;if(!left())return fin();$('clk').textContent='เหลือ '+mm(left());$('cn').textContent=`ตอบแล้ว ${cnt()} จาก ${M.length}`}
+function tm(){clearInterval(tick);if(!S.t){$('tm').innerHTML='<p style="margin-top:20px"><button class="go" id="start">เริ่มจับเวลา</button></p>';return}
+ if(!S.t.done){$('tm').innerHTML=`<div class="bar"><span id="clk"></span><span id="cn"></span><button class="go" id="send">ส่งคำตอบ</button></div>`+M.map((q,i)=>card(q,i,S.t.a[q.id],'exam')).join('')+'<div class="q"><button class="go" id="send2">ส่งคำตอบ</button></div>';bar();if(!S.t.done)tick=setInterval(bar,1000);return}
+ const ok=M.filter(q=>right(q,S.t.a[q.id])).length,bad=[...new Set(M.filter(q=>!right(q,S.t.a[q.id])).map(q=>q.t))];
+ $('tm').innerHTML=`<div class="res" id="res" tabindex="-1"><p class="big">${ok}/${M.length}</p><p>${bad.length?'ควรกลับไปดูหัวข้อเหล่านี้':'ถูกครบทุกข้อ พักผ่อนได้เลย'}</p><div class="jump">${bad.map(b=>{const t=TOPICS.find(t=>t.id===b);return `<button data-sum="${b}">${t.s||t.n}</button>`}).join('')}<button class="go" id="start">ทำชุดนี้ใหม่</button></div></div>`+M.map((q,i)=>card(q,i,S.t.a[q.id],'done')).join('')}
+function fin(){clearInterval(tick);S.t.done=1;save();tm();$('res').scrollIntoView({block:'center'});$('res').focus({preventScroll:true})}
+$('tm').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='start'){S.t={end:Date.now()+DUR,a:{}};save();tm();scrollTo(0,0)}
+ else if(b.id.startsWith('send')){const n=M.length-cnt();if(n&&!b.dataset.sure){b.dataset.sure=1;b.textContent=`ยังไม่ตอบ ${n} ข้อ กดอีกครั้งเพื่อส่ง`;return}fin()}
+ else if(b.dataset.sum)goSum($('s-'+b.dataset.sum));
+ else if(b.dataset.q){S.t.a[b.dataset.q]=+b.dataset.v;for(const x of b.parentNode.children){x.classList.toggle('sel',x===b);x.setAttribute('aria-pressed',x===b)}bar();save()}};
+$('tm').oninput=e=>{S.t.a[e.target.id.slice(2)]=e.target.value;bar();save()};
+$('tm').onsubmit=e=>e.preventDefault();
+
+const start=d=>{try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}load(d);if(S.cur==='wrong')wl=wrong().map(q=>q.id);sum();bindLab();lab();prac();wr();tm();route()};
+start();
+}
+</script></body></html>
