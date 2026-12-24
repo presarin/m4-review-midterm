@@ -99,10 +99,11 @@ details>div{padding-bottom:22px}details ul{padding-left:1.2em;margin:0}details l
 .link{background:none;border:0;color:var(--link);text-decoration:underline;font-weight:500;margin-top:20px;padding:0}
 @media(min-width:760px){nav.b{padding-inline:calc(50vw - 340px)}}
 @media(max-width:760px){.ctl>div{grid-template-columns:1fr 1fr}}
+.hi{margin-bottom:20px}.hi form{background:var(--soft);border-radius:14px;padding:14px 16px;max-width:520px}.hi label{font-weight:600}.hi form div{display:flex;gap:8px;margin-top:6px}.hi input{flex:1;min-width:0;min-height:46px;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}.hi button{flex:none}#hiM{margin:8px 0 0;font-weight:500}#hiM:empty{display:none}#hiG{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0}#hiT{font-size:24px;overflow-wrap:anywhere;min-width:0}#hiG button{font-size:15px}.hi [hidden],.hi[hidden]{display:none!important}
 </style></head><body>
 <header class="t"><div><b>เตรียมสอบกลางภาค ม.4</b><p id="when">ค 31102 สอบศุกร์ 25 ธ.ค. 2569 เวลา 08:30&nbsp;น.</p></div></header>
 <main>
-<section id="v-home"><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
+<section id="v-home"><div id="hi" class="hi" hidden><form id="hiF"><label for="hiI">รหัสนักเรียน 7 หลัก</label><div><input id="hiI" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="hiM"><button class="go" id="hiB">เข้าใช้</button><button type="button" id="hiS">ข้าม</button></div><p id="hiM" role="status"></p></form><p id="hiG"><b id="hiT"></b><button type="button" id="hiC">เปลี่ยนคน</button></p></div><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
 <a href="#practice"><span><b>ฝึกทำโจทย์</b>40 ข้อ ทีละข้อ รู้ผลทันที</span></a>
 <a href="#summary"><span><b>อ่านสรุป</b>10 หัวข้อ แตะเพื่อเปิดอ่าน</span></a>
 <a href="#written"><span><b>เขียนแสดงวิธีทำ</b>4 ข้อ มีเฉลยทีละขั้น</span></a>
@@ -360,4 +361,11 @@ $('tm').onsubmit=e=>e.preventDefault();
 const start=d=>{try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}load(d);if(S.cur==='wrong')wl=wrong().map(q=>q.id);sum();bindLab();lab();prac();wr();tm();route()};
 start();
 }
-</script></body></html>
+</script><script>(()=>{const K='m4-who',U='https://script.google.com/macros/s/AKfycbybSMALWScHVVd2GtT2uKgBwoTIagmuMqdq9o0CDBFgF9kwz8ztQKin0ax4Nw-jBAq9GQ/exec',g=i=>document.getElementById(i);let w=null;try{w=JSON.parse(localStorage.getItem(K))}catch(e){}
+const show=()=>{g('hi').hidden=!!(w&&w.skip);g('hiF').hidden=!!w;g('hiG').hidden=!(w&&w.n);g('hiT').textContent=w&&w.n?'สวัสดี '+w.n:''},put=v=>{w=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}show()};
+g('hiF').onsubmit=async e=>{e.preventDefault();const id=g('hiI').value.trim(),m=g('hiM'),b=g('hiB');if(b.disabled)return;if(!/^[0-9]{7}$/.test(id)){m.textContent='ใส่รหัสเป็นตัวเลขให้ครบ 7 หลัก';return}
+b.disabled=true;m.textContent='กำลังค้นชื่อ…';const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
+try{const r=await fetch(U,{method:'POST',body:id,credentials:'omit',signal:c.signal}),d=await r.json();if(w)return;if(d.n){m.textContent='';g('hiI').value='';put({n:String(d.n)})}else m.textContent='ไม่พบรหัสนี้ ตรวจเลขอีกครั้ง หรือเลือกเมนูด้านล่างได้เลย'}
+catch(x){m.textContent='ตอนนี้ค้นชื่อไม่ได้ เลือกเมนูด้านล่างทำโจทย์ได้เลย'}finally{clearTimeout(t);b.disabled=false}};
+g('hiS').onclick=()=>put({skip:1});g('hiC').onclick=()=>{w=null;try{localStorage.removeItem(K)}catch(e){}show();g('hiI').focus()};show()})()</script>
+</body></html>
