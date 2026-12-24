@@ -6,9 +6,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1230);--ink:light-dark(#14173a,#eef0ff);--mut:light-dark(#535877,#b3b8dc);
---blue:light-dark(#2336c4,#2b3fd6);--link:light-dark(#2336c4,#aab6ff);--soft:light-dark(#eceffd,#1b2050);--line:light-dark(#cdd3f2,#383f7d);
---red:light-dark(#d1301b,#ff8a75);--redbg:light-dark(#ffebe6,#43202c);--ok:light-dark(#0b6b56,#7fe0c4);--okbg:light-dark(#dff5ee,#123c40);--hot:#ff6a4d}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a13);--ink:light-dark(#15231c,#ecf5ef);--mut:light-dark(#4c5e54,#abc2b5);
+--blue:light-dark(#14533a,#1d6b4b);--link:light-dark(#14533a,#93d6b2);--soft:light-dark(#eef3ec,#162a20);--line:light-dark(#c8d5cb,#355445);
+--red:light-dark(#b3202c,#ff9a94);--redbg:light-dark(#fdeaea,#45201f);--ok:light-dark(#0b6b56,#7fe0c4);--okbg:light-dark(#d8f3e4,#124534);--hot:#c98a0a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
@@ -22,15 +22,15 @@ button:disabled{cursor:default}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 .go{background:var(--blue);border-color:var(--blue);color:#fff}
 a{color:var(--link);font-weight:600}
-.hero p{color:#e2e6ff;margin-top:12px;max-width:46ch}
+.hero p{color:#dcefe3;margin-top:12px;max-width:46ch}
 .when{font-size:19px;font-weight:600;color:#fff!important}
-.go2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.go2 a{background:#fff;color:#2336c4;border-radius:10px;padding:9px 18px;text-decoration:none}.go2 a+a{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #b8c1ff}
+.go2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.go2 a{background:#fff;color:#14533a;border-radius:10px;padding:9px 18px;text-decoration:none}.go2 a+a{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #a9d3bb}
 .lab svg{display:block;width:100%;height:auto;max-height:430px}
 .eq{font-size:clamp(20px,2.6vw,26px);text-align:center;min-height:44px}
 .ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
-.ctl>div{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;background:#1a2aa3;border-radius:12px}
+.ctl>div{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;background:#0d3d2a;border-radius:12px}
 .ctl button,.pick button{background:none;border:0;color:#fff;padding:0 10px}.ctl button{font-size:24px}.ctl span{font-size:15px;line-height:1.2;font-variant-numeric:tabular-nums}
-.pick{display:flex;justify-content:center;gap:4px}.pick button[aria-pressed=true]{background:#fff;color:#2336c4}
+.pick{display:flex;justify-content:center;gap:4px}.pick button[aria-pressed=true]{background:#fff;color:#14533a}
 .say{text-align:center;margin:10px auto 0!important;max-width:none!important}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1.5px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:4px max(5vw,16px)}
 nav a{flex:none;text-decoration:none;padding:9px 12px;color:var(--ink)}
@@ -72,7 +72,7 @@ nav a{flex:none;text-decoration:none;padding:9px 12px;color:var(--ink)}
 body{font-size:18px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 html{scroll-behavior:auto;scroll-padding-top:12px}
 main{max-width:720px;margin:auto;padding:20px 16px 40px}
-header.t{background:var(--blue);color:#fff;padding:18px 16px}header.t div{max-width:688px;margin:auto}header.t b{font-size:22px;line-height:1.3;display:block}header.t p{color:#e2e6ff;font-size:16px}
+header.t{background:var(--blue);color:#fff;padding:18px 16px}header.t div{max-width:688px;margin:auto}header.t b{font-size:22px;line-height:1.3;display:block}header.t p{color:#dcefe3;font-size:16px}
 h1{font-size:30px}h2{font-size:28px}
 [hidden]{display:none!important}
 nav.b{position:fixed;inset:auto 0 0;top:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:0 4px env(safe-area-inset-bottom,0px);border:0;border-top:1.5px solid var(--line);overflow:visible;max-width:none}
@@ -99,12 +99,21 @@ details>div{padding-bottom:22px}details ul{padding-left:1.2em;margin:0}details l
 .link{background:none;border:0;color:var(--link);text-decoration:underline;font-weight:500;margin-top:20px;padding:0}
 @media(min-width:760px){nav.b{padding-inline:calc(50vw - 340px)}}
 @media(max-width:760px){.ctl>div{grid-template-columns:1fr 1fr}}
-.hi{background:var(--soft);border-radius:14px;padding:18px;max-width:520px;margin:0 auto;display:none}.lk .hi{display:block}.lk main>section,.lk nav.b{display:none!important}.hi label{display:block;margin-top:8px;font-weight:600}.hi div{display:flex;gap:8px;margin-top:6px}.hi input{flex:1;min-width:0;min-height:48px;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}#hiM{margin:10px 0 0;font-weight:500}#hiM:empty{display:none}#hiG{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0 0 20px}#hiG[hidden]{display:none}#hiT{font-size:24px;overflow-wrap:anywhere;min-width:0}#hiG button{flex:none;font-size:15px}
+.hi{display:none}.lk .hi{display:block}.lk main>section,.lk nav.b{display:none!important}
+#hiG{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0}#hiG[hidden]{display:none}#hiT{font-size:24px;overflow-wrap:anywhere;min-width:0}#hiG button{flex:none;font-size:15px}
+.xm{color:var(--red);font-weight:600;margin:2px 0 18px}.menu a:first-child{background:#b3202c}
+.lk header.t,header.t:has(#when:not([hidden])){padding-bottom:12px}.lk header.t::after,header.t:has(#when:not([hidden]))::after{content:"";display:block;height:30px;margin:12px -16px -12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='30'%3E%3Cpath d='M0 3Q30 17 60 3T120 3' fill='none' stroke='%23a9d3bb' stroke-width='1.5'/%3E%3Cpath d='M0 3Q30 17 60 3Q90 17 120 3' fill='none' stroke='%23a9d3bb' stroke-width='1.5'/%3E%3Cg%3E%3Cellipse cx='15' cy='15' rx='4.5' ry='6.5' fill='%23f2c14e'/%3E%3Cellipse cx='45' cy='15' rx='4.5' ry='6.5' fill='%23ef5a5a'/%3E%3Cellipse cx='75' cy='15' rx='4.5' ry='6.5' fill='%23fff'/%3E%3Cellipse cx='105' cy='15' rx='4.5' ry='6.5' fill='%23f2c14e'/%3E%3C/g%3E%3C/svg%3E") 50% 0/120px 30px repeat-x}
+body.lk{background:#14533a radial-gradient(circle,#ffffff8c 2px,#fff0 2.5px) 0 0/92px 118px;background-image:radial-gradient(circle at 20% 30%,#ffffff8c 2px,#fff0 2.6px),radial-gradient(circle at 70% 75%,#ffffff59 3px,#fff0 3.6px);background-size:92px 118px,146px 170px;min-height:100vh}.lk header.t{background:#14533a}
+.hi{max-width:400px;margin:0 auto;text-align:center}.bow{display:block;width:132px;margin:0 auto -7px;position:relative;z-index:1}
+.lid{height:42px;margin:0 -8px;border-radius:8px;background:linear-gradient(90deg,#fff0 calc(50% - 17px),#f2c14e 0 calc(50% + 17px),#fff0 0) #c92a36;position:relative;z-index:1;box-shadow:0 5px 0 #7d121c}
+.box{padding:30px 16px 22px;border-radius:0 0 12px 12px;background:linear-gradient(90deg,#fff0 calc(50% - 17px),#e0ab35 0 calc(50% + 17px),#fff0 0) #a81d29}
+.tag{color-scheme:light;background:#fffaf0;color:#15231c;border-radius:12px;padding:18px 16px}.tag h1{font-size:25px;line-height:1.35}.tag label{display:block;margin:6px 0 10px}.tag input{display:block;width:100%;min-height:54px;text-align:center;font-size:22px;font-weight:600;letter-spacing:.12em;padding:6px 12px;border:1.5px solid #7d6a45;border-radius:10px;background:#fff}.tag .go{width:100%;min-height:54px;margin-top:10px;font-size:19px;background:#14533a;border-color:#14533a}#hiM{margin:10px 0 0;font-weight:600;color:#8f1722}#hiM:empty{display:none}
+@media(prefers-reduced-motion:no-preference){.top3{transition:transform .6s cubic-bezier(.2,.8,.3,1),opacity .6s}.open .top3{transform:translateY(-70px) rotate(-7deg);opacity:0}}
 </style></head><body class="lk">
 <header class="t"><div><b>เตรียมสอบกลางภาค ม.4</b><p id="when">ค 31102 สอบศุกร์ 25 ธ.ค. 2569 เวลา 08:30&nbsp;น.</p></div></header>
 <main>
-<form id="hiF" class="hi"><h1>ใส่รหัสก่อนเริ่ม</h1><label for="hiI">รหัสนักเรียน 7 หลัก</label><div><input id="hiI" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="hiM"><button class="go" id="hiB">เข้าใช้</button></div><p id="hiM" role="status"></p></form>
-<section id="v-home"><p id="hiG" hidden><b id="hiT"></b><button type="button" id="hiC">เปลี่ยนคน</button></p><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
+<form id="hiF" class="hi"><div class="top3"><svg class="bow" viewBox="0 0 132 62" aria-hidden="true"><path d="M62 54C40 58 8 50 10 26 12 4 44 8 66 50 88 8 120 4 122 26 124 50 92 58 70 54z" fill="#f2c14e"/><path d="M58 48C44 46 24 42 26 28 28 18 46 26 58 48zM74 48C88 46 108 42 106 28 104 18 86 26 74 48z" fill="#b98215"/><rect x="54" y="38" width="24" height="24" rx="8" fill="#ffd978"/></svg><div class="lid"></div></div><div class="box"><div class="tag"><h1>ของขวัญคริสต์มาสจากครู</h1><label for="hiI">ใส่รหัสนักเรียน 7 หลักเพื่อเปิดกล่อง</label><input id="hiI" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="hiM"><button class="go" id="hiB">เปิดของขวัญ</button><p id="hiM" role="status"></p></div></div></form>
+<section id="v-home"><p id="hiG" hidden><b id="hiT"></b><button type="button" id="hiC">เปลี่ยนคน</button></p><p class="xm">สุขสันต์วันคริสต์มาส ตั้งใจสอบนะ</p><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
 <a href="#practice"><span><b>ฝึกทำโจทย์</b>40 ข้อ ทีละข้อ รู้ผลทันที</span></a>
 <a href="#summary"><span><b>อ่านสรุป</b>10 หัวข้อ แตะเพื่อเปิดอ่าน</span></a>
 <a href="#written"><span><b>เขียนแสดงวิธีทำ</b>4 ข้อ มีเฉลยทีละขั้น</span></a>
@@ -269,16 +278,16 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 /* กราฟ */
 function plot(f,o={}){
  const L=o.l||6,W=360,u=W/(2*L),X=x=>W/2+x*u,Y=y=>W/2-y*u,c=o.hero;
- const grid=c?'#4355dd':'var(--line)',ax=c?'#fff':'var(--ink)';let s='';
+ const grid=c?'#3f8062':'var(--line)',ax=c?'#fff':'var(--ink)';let s='';
  for(let i=-L;i<=L;i++)s+=`<path d="M${X(i)} 0V${W}M0 ${Y(i)}H${W}" stroke="${grid}" stroke-width="1"/>`;
  s+=`<path d="M0 ${W/2}H${W}M${W/2} 0V${W}" stroke="${ax}" stroke-width="1.6"/>`;
  for(let i=-L+1;i<L;i++)if(i&&(L<8||i%2===0))s+=`<text x="${X(i)}" y="${W/2+14}" text-anchor="middle">${i}</text><text x="${W/2-6}" y="${Y(i)+4}" text-anchor="end">${i}</text>`;
  s+=`<text x="${W-9}" y="${W/2-7}">X</text><text x="${W/2+7}" y="13">Y</text>`;
  const path=(g,st)=>{let d='',on=false;for(let i=0;i<=480;i++){const x=-L+i*2*L/480,y=g(x);if(Math.abs(y)>L+1){on=false;continue}d+=(on?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);on=true}return `<path d="${d}" fill="none" ${st}/>`};
- if(o.base)s+=path(o.base,'stroke="#b8c1ff" stroke-width="2" stroke-dasharray="5 6"');
+ if(o.base)s+=path(o.base,'stroke="#a9d3bb" stroke-width="2" stroke-dasharray="5 6"');
  s+=path(f,`stroke="${c?'#fff':'var(--link)'}" stroke-width="${c?4:3}" stroke-linejoin="round"`);
  for(const [x,y] of o.p||[]){const r=x>L-3;s+=`<circle cx="${X(x)}" cy="${Y(y)}" r="${c?7:5}" fill="var(--hot)"/>`;if(o.tag!==false)s+=`<text class="pt" x="${X(x)+(r?-9:9)}" y="${Y(y)+(y<-L+1||y>0?-9:18)}" text-anchor="${r?'end':'start'}">(${x}, ${y})</text>`}
- return `<svg class="g" viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(o.d||'กราฟ')}" style="font:${c?12:13}px Sarabun,sans-serif;fill:${c?'#fff':'var(--ink)'}"><style>.pt{font-weight:700;font-size:15px;paint-order:stroke;stroke:${c?'#2336c4':'var(--bg)'};stroke-width:4px}</style>${s}</svg>`}
+ return `<svg class="g" viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(o.d||'กราฟ')}" style="font:${c?12:13}px Sarabun,sans-serif;fill:${c?'#fff':'var(--ink)'}"><style>.pt{font-weight:700;font-size:15px;paint-order:stroke;stroke:${c?'#14533a':'var(--bg)'};stroke-width:4px}</style>${s}</svg>`}
 
 /* กราฟเลื่อนได้ */
 const sg=(n,z)=>n===0?z:(n>0?'+':'-')+Math.abs(n);
@@ -367,6 +376,6 @@ const show=()=>{document.body.classList.toggle('lk',!w);g('hiG').hidden=!(w&&w.n
 g('hiF').onsubmit=async e=>{e.preventDefault();const id=g('hiI').value.trim(),m=g('hiM'),b=g('hiB');if(b.disabled)return;if(!/^[0-9]{7}$/.test(id)){m.textContent='ใส่รหัสเป็นตัวเลขให้ครบ 7 หลัก';return}
 b.disabled=true;m.textContent='กำลังค้นชื่อ…';const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
 try{const r=await fetch(U,{method:'POST',body:id,credentials:'omit',signal:c.signal}),d=await r.json();if(d.n){w={n:String(d.n)};m.textContent='';g('hiI').value='';try{localStorage.setItem(K,JSON.stringify(w))}catch(e){}}else if(d.b)w={};else m.textContent='ไม่พบรหัสนี้ ตรวจเลขอีกครั้ง'}
-catch(x){w={}}finally{clearTimeout(t);b.disabled=false}if(w){m.textContent='';show();scrollTo(0,0)}};
+catch(x){w={}}finally{clearTimeout(t);b.disabled=false}if(w){m.textContent='';const f=g('hiF');f.classList.add('open');setTimeout(()=>{f.classList.remove('open');show();scrollTo(0,0)},matchMedia('(prefers-reduced-motion:reduce)').matches?0:600)}};
 g('hiC').onclick=()=>{w=null;try{localStorage.removeItem(K)}catch(e){}show();g('hiI').focus()};show()})()</script>
 </body></html>
