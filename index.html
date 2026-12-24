@@ -3,7 +3,7 @@
 <title>เตรียมสอบกลางภาค ค 31102</title>
 <meta name="description" content="หน้าเว็บภาษาไทยสำหรับทบทวนคณิตศาสตร์ ม.4 เรื่องความสัมพันธ์และฟังก์ชัน ออกแบบสำหรับมือถือ มีเมนูล่าง 5 ปุ่ม สรุป 10 หัวข้อแบบแตะเปิด แบบฝึกหัดทีละข้อที่ตรวจทันที โจทย์แสดงวิธีทำ ชุดจับเวลา 12 ข้อ และลิงก์คลังเกม พื้นขาวตัดน้ำเงิน Thai math exam review, practice quiz, study guide.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1230);--ink:light-dark(#14173a,#eef0ff);--mut:light-dark(#535877,#b3b8dc);
@@ -12,7 +12,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Anuphan,"Noto Sans Thai","Sarabun",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Sarabun,"Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
 h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(34px,5.4vw,52px);line-height:1.2;font-weight:700;text-wrap:balance}
 h1 span{display:inline-block}h2{font-size:clamp(28px,4vw,40px);line-height:1.25;font-weight:700}h3{font-size:22px;line-height:1.35;font-weight:700}
@@ -99,11 +99,12 @@ details>div{padding-bottom:22px}details ul{padding-left:1.2em;margin:0}details l
 .link{background:none;border:0;color:var(--link);text-decoration:underline;font-weight:500;margin-top:20px;padding:0}
 @media(min-width:760px){nav.b{padding-inline:calc(50vw - 340px)}}
 @media(max-width:760px){.ctl>div{grid-template-columns:1fr 1fr}}
-.hi{margin-bottom:20px}.hi form{background:var(--soft);border-radius:14px;padding:14px 16px;max-width:520px}.hi label{font-weight:600}.hi form div{display:flex;gap:8px;margin-top:6px}.hi input{flex:1;min-width:0;min-height:46px;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}.hi button{flex:none}#hiM{margin:8px 0 0;font-weight:500}#hiM:empty{display:none}#hiG{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0}#hiT{font-size:24px;overflow-wrap:anywhere;min-width:0}#hiG button{font-size:15px}.hi [hidden],.hi[hidden]{display:none!important}
-</style></head><body>
+.hi{background:var(--soft);border-radius:14px;padding:18px;max-width:520px;margin:0 auto;display:none}.lk .hi{display:block}.lk main>section,.lk nav.b{display:none!important}.hi label{display:block;margin-top:8px;font-weight:600}.hi div{display:flex;gap:8px;margin-top:6px}.hi input{flex:1;min-width:0;min-height:48px;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}#hiM{margin:10px 0 0;font-weight:500}#hiM:empty{display:none}#hiG{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0 0 20px}#hiG[hidden]{display:none}#hiT{font-size:24px;overflow-wrap:anywhere;min-width:0}#hiG button{flex:none;font-size:15px}
+</style></head><body class="lk">
 <header class="t"><div><b>เตรียมสอบกลางภาค ม.4</b><p id="when">ค 31102 สอบศุกร์ 25 ธ.ค. 2569 เวลา 08:30&nbsp;น.</p></div></header>
 <main>
-<section id="v-home"><div id="hi" class="hi" hidden><form id="hiF"><label for="hiI">รหัสนักเรียน 7 หลัก</label><div><input id="hiI" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="hiM"><button class="go" id="hiB">เข้าใช้</button><button type="button" id="hiS">ข้าม</button></div><p id="hiM" role="status"></p></form><p id="hiG"><b id="hiT"></b><button type="button" id="hiC">เปลี่ยนคน</button></p></div><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
+<form id="hiF" class="hi"><h1>ใส่รหัสก่อนเริ่ม</h1><label for="hiI">รหัสนักเรียน 7 หลัก</label><div><input id="hiI" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="hiM"><button class="go" id="hiB">เข้าใช้</button></div><p id="hiM" role="status"></p></form>
+<section id="v-home"><p id="hiG" hidden><b id="hiT"></b><button type="button" id="hiC">เปลี่ยนคน</button></p><h1>คืนนี้เริ่มจากตรงไหนดี</h1><div class="menu">
 <a href="#practice"><span><b>ฝึกทำโจทย์</b>40 ข้อ ทีละข้อ รู้ผลทันที</span></a>
 <a href="#summary"><span><b>อ่านสรุป</b>10 หัวข้อ แตะเพื่อเปิดอ่าน</span></a>
 <a href="#written"><span><b>เขียนแสดงวิธีทำ</b>4 ข้อ มีเฉลยทีละขั้น</span></a>
@@ -277,7 +278,7 @@ function plot(f,o={}){
  if(o.base)s+=path(o.base,'stroke="#b8c1ff" stroke-width="2" stroke-dasharray="5 6"');
  s+=path(f,`stroke="${c?'#fff':'var(--link)'}" stroke-width="${c?4:3}" stroke-linejoin="round"`);
  for(const [x,y] of o.p||[]){const r=x>L-3;s+=`<circle cx="${X(x)}" cy="${Y(y)}" r="${c?7:5}" fill="var(--hot)"/>`;if(o.tag!==false)s+=`<text class="pt" x="${X(x)+(r?-9:9)}" y="${Y(y)+(y<-L+1||y>0?-9:18)}" text-anchor="${r?'end':'start'}">(${x}, ${y})</text>`}
- return `<svg class="g" viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(o.d||'กราฟ')}" style="font:${c?12:13}px Anuphan,sans-serif;fill:${c?'#fff':'var(--ink)'}"><style>.pt{font-weight:700;font-size:15px;paint-order:stroke;stroke:${c?'#2336c4':'var(--bg)'};stroke-width:4px}</style>${s}</svg>`}
+ return `<svg class="g" viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(o.d||'กราฟ')}" style="font:${c?12:13}px Sarabun,sans-serif;fill:${c?'#fff':'var(--ink)'}"><style>.pt{font-weight:700;font-size:15px;paint-order:stroke;stroke:${c?'#2336c4':'var(--bg)'};stroke-width:4px}</style>${s}</svg>`}
 
 /* กราฟเลื่อนได้ */
 const sg=(n,z)=>n===0?z:(n>0?'+':'-')+Math.abs(n);
@@ -362,10 +363,10 @@ const start=d=>{try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}load(d
 start();
 }
 </script><script>(()=>{const K='m4-who',U='https://script.google.com/macros/s/AKfycbybSMALWScHVVd2GtT2uKgBwoTIagmuMqdq9o0CDBFgF9kwz8ztQKin0ax4Nw-jBAq9GQ/exec',g=i=>document.getElementById(i);let w=null;try{w=JSON.parse(localStorage.getItem(K))}catch(e){}
-const show=()=>{g('hi').hidden=!!(w&&w.skip);g('hiF').hidden=!!w;g('hiG').hidden=!(w&&w.n);g('hiT').textContent=w&&w.n?'สวัสดี '+w.n:''},put=v=>{w=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}show()};
+const show=()=>{document.body.classList.toggle('lk',!w);g('hiG').hidden=!(w&&w.n);g('hiT').textContent=w&&w.n?'สวัสดี '+w.n:''};if(w&&!w.n)w=null;
 g('hiF').onsubmit=async e=>{e.preventDefault();const id=g('hiI').value.trim(),m=g('hiM'),b=g('hiB');if(b.disabled)return;if(!/^[0-9]{7}$/.test(id)){m.textContent='ใส่รหัสเป็นตัวเลขให้ครบ 7 หลัก';return}
 b.disabled=true;m.textContent='กำลังค้นชื่อ…';const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
-try{const r=await fetch(U,{method:'POST',body:id,credentials:'omit',signal:c.signal}),d=await r.json();if(w)return;if(d.n){m.textContent='';g('hiI').value='';put({n:String(d.n)})}else m.textContent='ไม่พบรหัสนี้ ตรวจเลขอีกครั้ง หรือเลือกเมนูด้านล่างได้เลย'}
-catch(x){m.textContent='ตอนนี้ค้นชื่อไม่ได้ เลือกเมนูด้านล่างทำโจทย์ได้เลย'}finally{clearTimeout(t);b.disabled=false}};
-g('hiS').onclick=()=>put({skip:1});g('hiC').onclick=()=>{w=null;try{localStorage.removeItem(K)}catch(e){}show();g('hiI').focus()};show()})()</script>
+try{const r=await fetch(U,{method:'POST',body:id,credentials:'omit',signal:c.signal}),d=await r.json();if(d.n){w={n:String(d.n)};m.textContent='';g('hiI').value='';try{localStorage.setItem(K,JSON.stringify(w))}catch(e){}}else if(d.b)w={};else m.textContent='ไม่พบรหัสนี้ ตรวจเลขอีกครั้ง'}
+catch(x){w={}}finally{clearTimeout(t);b.disabled=false}if(w){m.textContent='';show();scrollTo(0,0)}};
+g('hiC').onclick=()=>{w=null;try{localStorage.removeItem(K)}catch(e){}show();g('hiI').focus()};show()})()</script>
 </body></html>
